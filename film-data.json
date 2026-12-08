@@ -1,0 +1,5207 @@
+{
+  "captured": "2026-12-08",
+  "films": [
+    {
+      "date": "2026-11-26",
+      "rating": 4.5,
+      "slug": "you-can-see-everything",
+      "title": "You Can See Everything",
+      "url": "/finn_cooke_/film/you-can-see-everything/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 4.60 based on 1,428,267 ratings",
+      "cast": [
+        "Elizabeth Holmes",
+        "Nathan Fielder",
+        "Billy Evans",
+        "Amanda Seyfried",
+        "Christopher Abbott"
+      ],
+      "directors": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "genres": [
+        "Documentary"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 175 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.6,
+      "minutes": 175
+    },
+    {
+      "date": "2026-01-11",
+      "rating": 4.5,
+      "slug": "marty-supreme",
+      "title": "Marty Supreme",
+      "url": "/finn_cooke_/film/marty-supreme/",
+      "year": 2025,
+      "entries": 2,
+      "averageText": "Weighted average of 4.00 based on 3,290,438 ratings",
+      "cast": [
+        "Timothée Chalamet",
+        "Gwyneth Paltrow",
+        "Odessa A'zion",
+        "Kevin O'Leary",
+        "Tyler, The Creator"
+      ],
+      "directors": [
+        "Josh Safdie"
+      ],
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 150 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4,
+      "minutes": 150
+    },
+    {
+      "date": "2026-11-10",
+      "rating": 4,
+      "slug": "the-royal-tenenbaums",
+      "title": "The Royal Tenenbaums",
+      "url": "/finn_cooke_/film/the-royal-tenenbaums/",
+      "year": 2001,
+      "entries": 1,
+      "averageText": "Weighted average of 4.11 based on 1,124,828 ratings",
+      "cast": [
+        "Gene Hackman",
+        "Anjelica Huston",
+        "Ben Stiller",
+        "Gwyneth Paltrow",
+        "Luke Wilson"
+      ],
+      "directors": [
+        "Wes Anderson"
+      ],
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/sf/k0/qu/5o/5xw30y0pSaMtTcuZW5VaQPiR8qb-0-230-0-345-crop.jpg?v=b945b566a6",
+      "runtime": " 110 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.11,
+      "minutes": 110
+    },
+    {
+      "date": "2026-11-07",
+      "rating": 3.5,
+      "slug": "primetime-2026",
+      "title": "Primetime",
+      "url": "/finn_cooke_/film/primetime-2026/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 3.61 based on 1,413,417 ratings",
+      "cast": [
+        "Robert Pattinson",
+        "Merritt Wever",
+        "Skyler Gisondo",
+        "Matthew Maher",
+        "Phoebe Bridgers"
+      ],
+      "directors": [
+        "Lance Oppenheim"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Crime"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 110 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.61,
+      "minutes": 110
+    },
+    {
+      "date": "2026-11-02",
+      "rating": 3.5,
+      "slug": "the-proposal-2009",
+      "title": "The Proposal",
+      "url": "/finn_cooke_/film/the-proposal-2009/",
+      "year": 2009,
+      "entries": 1,
+      "averageText": "Weighted average of 3.39 based on 1,106,574 ratings",
+      "cast": [
+        "Sandra Bullock",
+        "Ryan Reynolds",
+        "Malin Åkerman",
+        "Craig T. Nelson",
+        "Mary Steenburgen"
+      ],
+      "directors": [
+        "Anne Fletcher"
+      ],
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 108 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.39,
+      "minutes": 108
+    },
+    {
+      "date": "2026-11-01",
+      "rating": 2.5,
+      "slug": "up-in-the-air",
+      "title": "Up in the Air",
+      "url": "/finn_cooke_/film/up-in-the-air/",
+      "year": 2009,
+      "entries": 1,
+      "averageText": "Weighted average of 3.58 based on 201,124 ratings",
+      "cast": [
+        "George Clooney",
+        "Vera Farmiga",
+        "Anna Kendrick",
+        "Sam Elliott",
+        "Amy Morton"
+      ],
+      "directors": [
+        "Jason Reitman"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 110 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.58,
+      "minutes": 110
+    },
+    {
+      "date": "2026-10-27",
+      "rating": 4.5,
+      "slug": "the-wonderful-story-of-henry-sugar",
+      "title": "The Wonderful Story of Henry Sugar",
+      "url": "/finn_cooke_/film/the-wonderful-story-of-henry-sugar/",
+      "year": 2023,
+      "entries": 1,
+      "averageText": "Weighted average of 3.83 based on 642,794 ratings",
+      "cast": [
+        "Ralph Fiennes",
+        "Benedict Cumberbatch",
+        "Dev Patel",
+        "Ben Kingsley",
+        "Richard Ayoade"
+      ],
+      "directors": [
+        "Wes Anderson"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Adventure",
+        "Drama"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/2/9/3/6/4/829364-the-wonderful-story-of-henry-sugar-0-230-0-345-crop.jpg?v=887a913aa6",
+      "runtime": " 39 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.83,
+      "minutes": 39
+    },
+    {
+      "date": "2026-01-04",
+      "rating": 5,
+      "slug": "about-time",
+      "title": "About Time",
+      "url": "/finn_cooke_/film/about-time/",
+      "year": 2013,
+      "entries": 2,
+      "averageText": "Weighted average of 4.09 based on 1,747,147 ratings",
+      "cast": [
+        "Domhnall Gleeson",
+        "Rachel McAdams",
+        "Bill Nighy",
+        "Tom Hollander",
+        "Margot Robbie"
+      ],
+      "directors": [
+        "Richard Curtis"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 123 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.09,
+      "minutes": 123
+    },
+    {
+      "date": "2026-10-25",
+      "rating": 4,
+      "slug": "the-founder",
+      "title": "The Founder",
+      "url": "/finn_cooke_/film/the-founder/",
+      "year": 2016,
+      "entries": 1,
+      "averageText": "Weighted average of 3.42 based on 462,746 ratings",
+      "cast": [
+        "Michael Keaton",
+        "Nick Offerman",
+        "John Carroll Lynch",
+        "Linda Cardellini",
+        "B.J. Novak"
+      ],
+      "directors": [
+        "John Lee Hancock"
+      ],
+      "genres": [
+        "History",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 115 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.42,
+      "minutes": 115
+    },
+    {
+      "date": "2026-10-25",
+      "rating": 2.5,
+      "slug": "blackhat",
+      "title": "Blackhat",
+      "url": "/finn_cooke_/film/blackhat/",
+      "year": 2015,
+      "entries": 1,
+      "averageText": "Weighted average of 3.02 based on 72,971 ratings",
+      "cast": [
+        "Chris Hemsworth",
+        "Tang Wei",
+        "Leehom Wang",
+        "Viola Davis",
+        "Holt McCallany"
+      ],
+      "directors": [
+        "Michael Mann"
+      ],
+      "genres": [
+        "Thriller",
+        "Action",
+        "Crime"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 133 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.02,
+      "minutes": 133
+    },
+    {
+      "date": "2026-10-20",
+      "rating": 1,
+      "slug": "animals-2026",
+      "title": "Animals",
+      "url": "/finn_cooke_/film/animals-2026/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 2.22 based on 113,716 ratings",
+      "cast": [
+        "Ben Affleck",
+        "Kerry Washington",
+        "Gillian Anderson",
+        "Steven Yeun",
+        "Adriana Paz"
+      ],
+      "directors": [
+        "Ben Affleck"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller",
+        "Action"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 106 mins   More at IMDb TMDB  Report this page  ",
+      "average": 2.22,
+      "minutes": 106
+    },
+    {
+      "date": "2026-10-17",
+      "rating": 3.5,
+      "slug": "sicario-day-of-the-soldado",
+      "title": "Sicario: Day of the Soldado",
+      "url": "/finn_cooke_/film/sicario-day-of-the-soldado/",
+      "year": 2018,
+      "entries": 1,
+      "averageText": "Weighted average of 3.27 based on 196,387 ratings",
+      "cast": [
+        "Benicio del Toro",
+        "Josh Brolin",
+        "Isabela Merced",
+        "Jeffrey Donovan",
+        "Catherine Keener"
+      ],
+      "directors": [
+        "Stefano Sollima"
+      ],
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Action"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 122 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.27,
+      "minutes": 122
+    },
+    {
+      "date": "2026-10-17",
+      "rating": 4,
+      "slug": "fruitvale-station",
+      "title": "Fruitvale Station",
+      "url": "/finn_cooke_/film/fruitvale-station/",
+      "year": 2013,
+      "entries": 1,
+      "averageText": "Weighted average of 4.01 based on 182,783 ratings",
+      "cast": [
+        "Michael B. Jordan",
+        "Melonie Díaz",
+        "Octavia Spencer",
+        "Kevin Durand",
+        "Chad Michael Murray"
+      ],
+      "directors": [
+        "Ryan Coogler"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 85 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.01,
+      "minutes": 85
+    },
+    {
+      "date": "2026-10-03",
+      "rating": 2.5,
+      "slug": "before-the-devil-knows-youre-dead",
+      "title": "Before the Devil Knows You’re Dead",
+      "url": "/finn_cooke_/film/before-the-devil-knows-youre-dead/",
+      "year": 2007,
+      "entries": 1,
+      "averageText": "Weighted average of 3.72 based on 146,460 ratings",
+      "cast": [
+        "Philip Seymour Hoffman",
+        "Ethan Hawke",
+        "Albert Finney",
+        "Marisa Tomei",
+        "Aleksa Palladino"
+      ],
+      "directors": [
+        "Sidney Lumet"
+      ],
+      "genres": [
+        "Drama",
+        "Crime",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 117 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.72,
+      "minutes": 117
+    },
+    {
+      "date": "2026-10-02",
+      "rating": 4,
+      "slug": "the-ides-of-march",
+      "title": "The Ides of March",
+      "url": "/finn_cooke_/film/the-ides-of-march/",
+      "year": 2011,
+      "entries": 1,
+      "averageText": "Weighted average of 3.37 based on 139,934 ratings",
+      "cast": [
+        "Ryan Gosling",
+        "George Clooney",
+        "Philip Seymour Hoffman",
+        "Paul Giamatti",
+        "Evan Rachel Wood"
+      ],
+      "directors": [
+        "George Clooney"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 101 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.37,
+      "minutes": 101
+    },
+    {
+      "date": "2026-10-02",
+      "rating": 3.5,
+      "slug": "game-night",
+      "title": "Game Night",
+      "url": "/finn_cooke_/film/game-night/",
+      "year": 2018,
+      "entries": 1,
+      "averageText": "Weighted average of 3.51 based on 679,282 ratings",
+      "cast": [
+        "Jason Bateman",
+        "Rachel McAdams",
+        "Kyle Chandler",
+        "Sharon Horgan",
+        "Billy Magnussen"
+      ],
+      "directors": [
+        "John Francis Daley",
+        "Jonathan Goldstein"
+      ],
+      "genres": [
+        "Mystery",
+        "Comedy",
+        "Crime"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 100 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.51,
+      "minutes": 100
+    },
+    {
+      "date": "2026-10-02",
+      "rating": 1.5,
+      "slug": "unabomber-2026",
+      "title": "Unabomber",
+      "url": "/finn_cooke_/film/unabomber-2026/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 2.71 based on 181,447 ratings",
+      "cast": [
+        "Russell Crowe",
+        "Jacob Tremblay",
+        "Shailene Woodley",
+        "Annabelle Wallis",
+        "Alexander Ludwig"
+      ],
+      "directors": [
+        "Janus Metz"
+      ],
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 101 mins   More at IMDb TMDB  Report this page  ",
+      "average": 2.71,
+      "minutes": 101
+    },
+    {
+      "date": "2026-09-27",
+      "rating": 3,
+      "slug": "nocturnal-animals",
+      "title": "Nocturnal Animals",
+      "url": "/finn_cooke_/film/nocturnal-animals/",
+      "year": 2016,
+      "entries": 1,
+      "averageText": "Weighted average of 3.70 based on 732,726 ratings",
+      "cast": [
+        "Amy Adams",
+        "Jake Gyllenhaal",
+        "Michael Shannon",
+        "Aaron Taylor-Johnson",
+        "Isla Fisher"
+      ],
+      "directors": [
+        "Tom Ford"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/nu/i0/7z/nd/oHL437Dz1TGQMlKfpE6rSQJgMxb-0-230-0-345-crop.jpg?v=16ef03c9c1",
+      "runtime": " 116 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.7,
+      "minutes": 116
+    },
+    {
+      "date": "2026-09-13",
+      "rating": 3,
+      "slug": "good-time",
+      "title": "Good Time",
+      "url": "/finn_cooke_/film/good-time/",
+      "year": 2017,
+      "entries": 1,
+      "averageText": "Weighted average of 3.96 based on 875,161 ratings",
+      "cast": [
+        "Robert Pattinson",
+        "Benny Safdie",
+        "Buddy Duress",
+        "Taliah Webster",
+        "Jennifer Jason Leigh"
+      ],
+      "directors": [
+        "Benny Safdie",
+        "Josh Safdie"
+      ],
+      "genres": [
+        "Drama",
+        "Crime",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 102 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.96,
+      "minutes": 102
+    },
+    {
+      "date": "2026-09-06",
+      "rating": 1.5,
+      "slug": "the-butterfly-effect",
+      "title": "The Butterfly Effect",
+      "url": "/finn_cooke_/film/the-butterfly-effect/",
+      "year": 2004,
+      "entries": 1,
+      "averageText": "Weighted average of 3.63 based on 784,420 ratings",
+      "cast": [
+        "Ashton Kutcher",
+        "Amy Smart",
+        "Melora Walters",
+        "Elden Henson",
+        "William Lee Scott"
+      ],
+      "directors": [
+        "Eric Bress",
+        "J. Mackye Gruber"
+      ],
+      "genres": [
+        "Thriller",
+        "Science Fiction"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 113 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.63,
+      "minutes": 113
+    },
+    {
+      "date": "2026-02-07",
+      "rating": 5,
+      "slug": "la-la-land",
+      "title": "La La Land",
+      "url": "/finn_cooke_/film/la-la-land/",
+      "year": 2016,
+      "entries": 2,
+      "averageText": "Weighted average of 4.13 based on 5,488,523 ratings",
+      "cast": [
+        "Ryan Gosling",
+        "Emma Stone",
+        "John Legend",
+        "Rosemarie DeWitt",
+        "Finn Wittrock"
+      ],
+      "directors": [
+        "Damien Chazelle"
+      ],
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Romance"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 129 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.13,
+      "minutes": 129
+    },
+    {
+      "date": "2026-08-31",
+      "rating": 3.5,
+      "slug": "the-girl-with-the-dragon-tattoo-2011",
+      "title": "The Girl with the Dragon Tattoo",
+      "url": "/finn_cooke_/film/the-girl-with-the-dragon-tattoo-2011/",
+      "year": 2011,
+      "entries": 1,
+      "averageText": "Weighted average of 3.91 based on 720,833 ratings",
+      "cast": [
+        "Daniel Craig",
+        "Rooney Mara",
+        "Christopher Plummer",
+        "Stellan Skarsgård",
+        "Robin Wright"
+      ],
+      "directors": [
+        "David Fincher"
+      ],
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 158 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.91,
+      "minutes": 158
+    },
+    {
+      "date": "2026-08-30",
+      "rating": 3,
+      "slug": "casino-royale-2006",
+      "title": "Casino Royale",
+      "url": "/finn_cooke_/film/casino-royale-2006/",
+      "year": 2006,
+      "entries": 1,
+      "averageText": "Weighted average of 4.04 based on 1,218,144 ratings",
+      "cast": [
+        "Daniel Craig",
+        "Eva Green",
+        "Mads Mikkelsen",
+        "Judi Dench",
+        "Jeffrey Wright"
+      ],
+      "directors": [
+        "Martin Campbell"
+      ],
+      "genres": [
+        "Thriller",
+        "Action",
+        "Adventure"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 144 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.04,
+      "minutes": 144
+    },
+    {
+      "date": "2026-08-25",
+      "rating": 2,
+      "slug": "the-adjustment-bureau",
+      "title": "The Adjustment Bureau",
+      "url": "/finn_cooke_/film/the-adjustment-bureau/",
+      "year": 2011,
+      "entries": 1,
+      "averageText": "Weighted average of 3.23 based on 133,224 ratings",
+      "cast": [
+        "Matt Damon",
+        "Emily Blunt",
+        "Anthony Mackie",
+        "John Slattery",
+        "Michael Kelly"
+      ],
+      "directors": [
+        "George Nolfi"
+      ],
+      "genres": [
+        "Romance",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 106 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.23,
+      "minutes": 106
+    },
+    {
+      "date": "2026-08-24",
+      "rating": 3.5,
+      "slug": "tuner",
+      "title": "Tuner",
+      "url": "/finn_cooke_/film/tuner/",
+      "year": 2025,
+      "entries": 1,
+      "averageText": "Weighted average of 3.73 based on 235,999 ratings",
+      "cast": [
+        "Leo Woodall",
+        "Dustin Hoffman",
+        "Lior Raz",
+        "Havana Rose Liu",
+        "Tovah Feldshuh"
+      ],
+      "directors": [
+        "Daniel Roher"
+      ],
+      "genres": [
+        "Music",
+        "Romance",
+        "Crime"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 108 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.73,
+      "minutes": 108
+    },
+    {
+      "date": "2026-08-23",
+      "rating": 2,
+      "slug": "hes-just-not-that-into-you",
+      "title": "He’s Just Not That Into You",
+      "url": "/finn_cooke_/film/hes-just-not-that-into-you/",
+      "year": 2009,
+      "entries": 1,
+      "averageText": "Weighted average of 3.21 based on 625,135 ratings",
+      "cast": [
+        "Ben Affleck",
+        "Jennifer Aniston",
+        "Drew Barrymore",
+        "Jennifer Connelly",
+        "Kevin Connolly"
+      ],
+      "directors": [
+        "Ken Kwapis"
+      ],
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 129 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.21,
+      "minutes": 129
+    },
+    {
+      "date": "2026-08-23",
+      "rating": 3.5,
+      "slug": "obsession-2025",
+      "title": "Obsession",
+      "url": "/finn_cooke_/film/obsession-2025/",
+      "year": 2025,
+      "entries": 1,
+      "averageText": "Weighted average of 4.04 based on 5,758,571 ratings",
+      "cast": [
+        "Michael Johnston",
+        "Inde Navarrette",
+        "Cooper Tomlinson",
+        "Megan Lawless",
+        "Andy Richter"
+      ],
+      "directors": [
+        "Curry Barker"
+      ],
+      "genres": [
+        "Thriller",
+        "Horror"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 109 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.04,
+      "minutes": 109
+    },
+    {
+      "date": "2026-08-12",
+      "rating": 3.5,
+      "slug": "minority-report",
+      "title": "Minority Report",
+      "url": "/finn_cooke_/film/minority-report/",
+      "year": 2002,
+      "entries": 1,
+      "averageText": "Weighted average of 3.79 based on 608,744 ratings",
+      "cast": [
+        "Tom Cruise",
+        "Colin Farrell",
+        "Samantha Morton",
+        "Max von Sydow",
+        "Lois Smith"
+      ],
+      "directors": [
+        "Steven Spielberg"
+      ],
+      "genres": [
+        "Thriller",
+        "Science Fiction",
+        "Action"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 145 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.79,
+      "minutes": 145
+    },
+    {
+      "date": "2026-08-07",
+      "rating": 3,
+      "slug": "waves-2019",
+      "title": "Waves",
+      "url": "/finn_cooke_/film/waves-2019/",
+      "year": 2019,
+      "entries": 1,
+      "averageText": "Weighted average of 4.01 based on 700,542 ratings",
+      "cast": [
+        "Kelvin Harrison Jr.",
+        "Taylor Russell",
+        "Renée Elise Goldsberry",
+        "Sterling K. Brown",
+        "Lucas Hedges"
+      ],
+      "directors": [
+        "Trey Edward Shults"
+      ],
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 136 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.01,
+      "minutes": 136
+    },
+    {
+      "date": "2026-08-04",
+      "rating": 3.5,
+      "slug": "nightcrawler",
+      "title": "Nightcrawler",
+      "url": "/finn_cooke_/film/nightcrawler/",
+      "year": 2014,
+      "entries": 1,
+      "averageText": "Weighted average of 4.04 based on 2,039,106 ratings",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Rene Russo",
+        "Riz Ahmed",
+        "Bill Paxton",
+        "Kevin Rahm"
+      ],
+      "directors": [
+        "Dan Gilroy"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/g7/2e/vi/vy/A9ANrAWlmIovxzjAIiOgseSLNc9-0-230-0-345-crop.jpg?v=6bcb14c88c",
+      "runtime": " 118 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.04,
+      "minutes": 118
+    },
+    {
+      "date": "2026-07-28",
+      "rating": 3,
+      "slug": "marriage-story-2019",
+      "title": "Marriage Story",
+      "url": "/finn_cooke_/film/marriage-story-2019/",
+      "year": 2019,
+      "entries": 1,
+      "averageText": "Weighted average of 4.02 based on 1,482,005 ratings",
+      "cast": [
+        "Adam Driver",
+        "Scarlett Johansson",
+        "Laura Dern",
+        "Alan Alda",
+        "Ray Liotta"
+      ],
+      "directors": [
+        "Noah Baumbach"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/2/2/6/8/2/422682-marriage-story-0-230-0-345-crop.jpg?v=a312d638d9",
+      "runtime": " 137 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.02,
+      "minutes": 137
+    },
+    {
+      "date": "2026-07-26",
+      "rating": 3.5,
+      "slug": "the-invite-2026",
+      "title": "The Invite",
+      "url": "/finn_cooke_/film/the-invite-2026/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 3.91 based on 1,315,205 ratings",
+      "cast": [
+        "Olivia Wilde",
+        "Seth Rogen",
+        "Penélope Cruz",
+        "Edward Norton"
+      ],
+      "directors": [
+        "Olivia Wilde"
+      ],
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 107 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.91,
+      "minutes": 107
+    },
+    {
+      "date": "2026-07-25",
+      "rating": 4.5,
+      "slug": "the-odyssey-2026",
+      "title": "The Odyssey",
+      "url": "/finn_cooke_/film/the-odyssey-2026/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 4.33 based on 4,999,859 ratings",
+      "cast": [
+        "Matt Damon",
+        "Tom Holland",
+        "Anne Hathaway",
+        "Robert Pattinson",
+        "Himesh Patel"
+      ],
+      "directors": [
+        "Christopher Nolan"
+      ],
+      "genres": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 173 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.33,
+      "minutes": 173
+    },
+    {
+      "date": "2026-07-24",
+      "rating": 3,
+      "slug": "insomnia-2002",
+      "title": "Insomnia",
+      "url": "/finn_cooke_/film/insomnia-2002/",
+      "year": 2002,
+      "entries": 1,
+      "averageText": "Weighted average of 3.55 based on 465,414 ratings",
+      "cast": [
+        "Al Pacino",
+        "Robin Williams",
+        "Hilary Swank",
+        "Maura Tierney",
+        "Martin Donovan"
+      ],
+      "directors": [
+        "Christopher Nolan"
+      ],
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 118 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.55,
+      "minutes": 118
+    },
+    {
+      "date": "2026-07-22",
+      "rating": 2.5,
+      "slug": "the-spectacular-now",
+      "title": "The Spectacular Now",
+      "url": "/finn_cooke_/film/the-spectacular-now/",
+      "year": 2013,
+      "entries": 1,
+      "averageText": "Weighted average of 3.20 based on 304,005 ratings",
+      "cast": [
+        "Miles Teller",
+        "Shailene Woodley",
+        "Masam Holden",
+        "Kaitlyn Dever",
+        "Brie Larson"
+      ],
+      "directors": [
+        "James Ponsoldt"
+      ],
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 95 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.2,
+      "minutes": 95
+    },
+    {
+      "date": "2026-06-16",
+      "rating": 4,
+      "slug": "the-batman",
+      "title": "The Batman",
+      "url": "/finn_cooke_/film/the-batman/",
+      "year": 2022,
+      "entries": 1,
+      "averageText": "Weighted average of 4.06 based on 4,491,717 ratings",
+      "cast": [
+        "Robert Pattinson",
+        "Zoë Kravitz",
+        "Jeffrey Wright",
+        "Colin Farrell",
+        "Paul Dano"
+      ],
+      "directors": [
+        "Matt Reeves"
+      ],
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/4/8/9/1/4/348914-the-batman-0-230-0-345-crop.jpg?v=ec12a8b7ce",
+      "runtime": " 177 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.06,
+      "minutes": 177
+    },
+    {
+      "date": "2026-06-14",
+      "rating": 2.5,
+      "slug": "do-the-right-thing",
+      "title": "Do the Right Thing",
+      "url": "/finn_cooke_/film/do-the-right-thing/",
+      "year": 1989,
+      "entries": 1,
+      "averageText": "Weighted average of 4.39 based on 593,088 ratings",
+      "cast": [
+        "Danny Aiello",
+        "Ossie Davis",
+        "Ruby Dee",
+        "Richard Edson",
+        "Giancarlo Esposito"
+      ],
+      "directors": [
+        "Spike Lee"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 120 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.39,
+      "minutes": 120
+    },
+    {
+      "date": "2026-06-10",
+      "rating": 2.5,
+      "slug": "disclosure-day",
+      "title": "Disclosure Day",
+      "url": "/finn_cooke_/film/disclosure-day/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 3.00 based on 1,164,055 ratings",
+      "cast": [
+        "Emily Blunt",
+        "Josh O'Connor",
+        "Colin Firth",
+        "Eve Hewson",
+        "Colman Domingo"
+      ],
+      "directors": [
+        "Steven Spielberg"
+      ],
+      "genres": [
+        "Thriller",
+        "Science Fiction"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 146 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3,
+      "minutes": 146
+    },
+    {
+      "date": "2026-05-27",
+      "rating": 1,
+      "slug": "legends-2026",
+      "title": "Legends",
+      "url": "/finn_cooke_/film/legends-2026/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 3.86 based on 5,700 ratings",
+      "cast": [
+        "Tom Burke",
+        "Steve Coogan",
+        "Hayley Squires",
+        "Aml Ameen",
+        "Jasmine Blackborow"
+      ],
+      "directors": [
+        "Brady Hood",
+        "Julian Holmes"
+      ],
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 351 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.86,
+      "minutes": 351
+    },
+    {
+      "date": "2026-05-24",
+      "rating": 2,
+      "slug": "tom-clancys-jack-ryan-ghost-war",
+      "title": "Tom Clancy’s Jack Ryan: Ghost War",
+      "url": "/finn_cooke_/film/tom-clancys-jack-ryan-ghost-war/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 2.44 based on 40,739 ratings",
+      "cast": [
+        "John Krasinski",
+        "Wendell Pierce",
+        "Sienna Miller",
+        "Michael Kelly",
+        "Max Beesley"
+      ],
+      "directors": [
+        "Andrew Bernstein"
+      ],
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 107 mins   More at IMDb TMDB  Report this page  ",
+      "average": 2.44,
+      "minutes": 107
+    },
+    {
+      "date": "2026-05-23",
+      "rating": 4,
+      "slug": "harry-potter-and-the-deathly-hallows-part-2",
+      "title": "Harry Potter and the Deathly Hallows: Part 2",
+      "url": "/finn_cooke_/film/harry-potter-and-the-deathly-hallows-part-2/",
+      "year": 2011,
+      "entries": 1,
+      "averageText": "Weighted average of 4.04 based on 2,536,751 ratings",
+      "cast": [
+        "Daniel Radcliffe",
+        "Emma Watson",
+        "Rupert Grint",
+        "Ralph Fiennes",
+        "Alan Rickman"
+      ],
+      "directors": [
+        "David Yates"
+      ],
+      "genres": [
+        "Fantasy",
+        "Adventure"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 130 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.04,
+      "minutes": 130
+    },
+    {
+      "date": "2026-05-20",
+      "rating": 3,
+      "slug": "harry-potter-and-the-deathly-hallows-part-1",
+      "title": "Harry Potter and the Deathly Hallows: Part 1",
+      "url": "/finn_cooke_/film/harry-potter-and-the-deathly-hallows-part-1/",
+      "year": 2010,
+      "entries": 1,
+      "averageText": "Weighted average of 3.75 based on 2,345,819 ratings",
+      "cast": [
+        "Daniel Radcliffe",
+        "Emma Watson",
+        "Rupert Grint",
+        "Toby Jones",
+        "Helena Bonham Carter"
+      ],
+      "directors": [
+        "David Yates"
+      ],
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 146 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.75,
+      "minutes": 146
+    },
+    {
+      "date": "2026-05-17",
+      "rating": 4,
+      "slug": "harry-potter-and-the-half-blood-prince",
+      "title": "Harry Potter and the Half-Blood Prince",
+      "url": "/finn_cooke_/film/harry-potter-and-the-half-blood-prince/",
+      "year": 2009,
+      "entries": 1,
+      "averageText": "Weighted average of 3.76 based on 2,399,984 ratings",
+      "cast": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson",
+        "Jim Broadbent",
+        "Michael Gambon"
+      ],
+      "directors": [
+        "David Yates"
+      ],
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/3/8/5/51385-harry-potter-and-the-half-blood-prince-0-230-0-345-crop.jpg?v=789e7859c8",
+      "runtime": " 153 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.76,
+      "minutes": 153
+    },
+    {
+      "date": "2026-05-17",
+      "rating": 3,
+      "slug": "harry-potter-and-the-order-of-the-phoenix",
+      "title": "Harry Potter and the Order of the Phoenix",
+      "url": "/finn_cooke_/film/harry-potter-and-the-order-of-the-phoenix/",
+      "year": 2007,
+      "entries": 1,
+      "averageText": "Weighted average of 3.72 based on 2,539,692 ratings",
+      "cast": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson",
+        "Imelda Staunton",
+        "Helena Bonham Carter"
+      ],
+      "directors": [
+        "David Yates"
+      ],
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 138 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.72,
+      "minutes": 138
+    },
+    {
+      "date": "2026-05-17",
+      "rating": 3.5,
+      "slug": "harry-potter-and-the-goblet-of-fire",
+      "title": "Harry Potter and the Goblet of Fire",
+      "url": "/finn_cooke_/film/harry-potter-and-the-goblet-of-fire/",
+      "year": 2005,
+      "entries": 1,
+      "averageText": "Weighted average of 3.91 based on 2,876,104 ratings",
+      "cast": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson",
+        "Brendan Gleeson",
+        "Michael Gambon"
+      ],
+      "directors": [
+        "Mike Newell"
+      ],
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/4/5/0/51450-harry-potter-and-the-goblet-of-fire-0-230-0-345-crop.jpg?v=6b5c9896c9",
+      "runtime": " 157 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.91,
+      "minutes": 157
+    },
+    {
+      "date": "2026-05-17",
+      "rating": 4.5,
+      "slug": "harry-potter-and-the-prisoner-of-azkaban",
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "url": "/finn_cooke_/film/harry-potter-and-the-prisoner-of-azkaban/",
+      "year": 2004,
+      "entries": 1,
+      "averageText": "Weighted average of 4.15 based on 3,524,948 ratings",
+      "cast": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson",
+        "Robbie Coltrane",
+        "Michael Gambon"
+      ],
+      "directors": [
+        "Alfonso Cuarón"
+      ],
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 141 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.15,
+      "minutes": 141
+    },
+    {
+      "date": "2026-05-16",
+      "rating": 2.5,
+      "slug": "harry-potter-and-the-chamber-of-secrets",
+      "title": "Harry Potter and the Chamber of Secrets",
+      "url": "/finn_cooke_/film/harry-potter-and-the-chamber-of-secrets/",
+      "year": 2002,
+      "entries": 1,
+      "averageText": "Weighted average of 3.66 based on 2,863,936 ratings",
+      "cast": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson",
+        "Kenneth Branagh",
+        "Toby Jones"
+      ],
+      "directors": [
+        "Chris Columbus"
+      ],
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/rj/yc/zl/ex/g8IQhqYYLERU0UxjVaySP46PFEZ-0-230-0-345-crop.jpg?v=d867145245",
+      "runtime": " 161 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.66,
+      "minutes": 161
+    },
+    {
+      "date": "2026-05-16",
+      "rating": 3.5,
+      "slug": "harry-potter-and-the-philosophers-stone",
+      "title": "Harry Potter and the Philosopher’s Stone",
+      "url": "/finn_cooke_/film/harry-potter-and-the-philosophers-stone/",
+      "year": 2001,
+      "entries": 1,
+      "averageText": "Weighted average of 3.84 based on 3,543,001 ratings",
+      "cast": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson",
+        "Richard Harris",
+        "Tom Felton"
+      ],
+      "directors": [
+        "Chris Columbus"
+      ],
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 152 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.84,
+      "minutes": 152
+    },
+    {
+      "date": "2026-05-15",
+      "rating": 4,
+      "slug": "source-code",
+      "title": "Source Code",
+      "url": "/finn_cooke_/film/source-code/",
+      "year": 2011,
+      "entries": 1,
+      "averageText": "Weighted average of 3.51 based on 381,815 ratings",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Michelle Monaghan",
+        "Vera Farmiga",
+        "Jeffrey Wright",
+        "Michael Arden"
+      ],
+      "directors": [
+        "Duncan Jones"
+      ],
+      "genres": [
+        "Science Fiction",
+        "Mystery",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 93 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.51,
+      "minutes": 93
+    },
+    {
+      "date": "2026-05-14",
+      "rating": 2.5,
+      "slug": "first-reformed",
+      "title": "First Reformed",
+      "url": "/finn_cooke_/film/first-reformed/",
+      "year": 2017,
+      "entries": 1,
+      "averageText": "Weighted average of 4.03 based on 282,424 ratings",
+      "cast": [
+        "Ethan Hawke",
+        "Amanda Seyfried",
+        "Cedric the Entertainer",
+        "Victoria Hill",
+        "Philip Ettinger"
+      ],
+      "directors": [
+        "Paul Schrader"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 113 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.03,
+      "minutes": 113
+    },
+    {
+      "date": "2026-05-04",
+      "rating": 4.5,
+      "slug": "2001-a-space-odyssey",
+      "title": "2001: A Space Odyssey",
+      "url": "/finn_cooke_/film/2001-a-space-odyssey/",
+      "year": 1968,
+      "entries": 1,
+      "averageText": "Weighted average of 4.22 based on 1,678,671 ratings",
+      "cast": [
+        "Keir Dullea",
+        "Gary Lockwood",
+        "William Sylvester",
+        "Douglas Rain",
+        "Daniel Richter"
+      ],
+      "directors": [
+        "Stanley Kubrick"
+      ],
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Mystery"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/9/8/7/51987-2001-a-space-odyssey-0-230-0-345-crop.jpg?v=a69c46a272",
+      "runtime": " 149 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.22,
+      "minutes": 149
+    },
+    {
+      "date": "2026-05-04",
+      "rating": 5,
+      "slug": "dune-part-two",
+      "title": "Dune: Part Two",
+      "url": "/finn_cooke_/film/dune-part-two/",
+      "year": 2024,
+      "entries": 1,
+      "averageText": "Weighted average of 4.38 based on 3,909,469 ratings",
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson",
+        "Javier Bardem",
+        "Josh Brolin"
+      ],
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "genres": [
+        "Adventure",
+        "Science Fiction"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 167 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.38,
+      "minutes": 167
+    },
+    {
+      "date": "2026-05-04",
+      "rating": 4,
+      "slug": "dune-2021",
+      "title": "Dune",
+      "url": "/finn_cooke_/film/dune-2021/",
+      "year": 2021,
+      "entries": 1,
+      "averageText": "Weighted average of 3.90 based on 4,765,816 ratings",
+      "cast": [
+        "Timothée Chalamet",
+        "Rebecca Ferguson",
+        "Oscar Isaac",
+        "Jason Momoa",
+        "Stellan Skarsgård"
+      ],
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/nx/8b/vs/gc/cDbNAY0KM84cxXhmj8f0dLWza3t-0-230-0-345-crop.jpg?v=49eed12751",
+      "runtime": " 155 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.9,
+      "minutes": 155
+    },
+    {
+      "date": "2026-05-04",
+      "rating": 3,
+      "slug": "thief",
+      "title": "Thief",
+      "url": "/finn_cooke_/film/thief/",
+      "year": 1981,
+      "entries": 1,
+      "averageText": "Weighted average of 4.07 based on 253,900 ratings",
+      "cast": [
+        "James Caan",
+        "Tuesday Weld",
+        "Robert Prosky",
+        "Willie Nelson",
+        "Jim Belushi"
+      ],
+      "directors": [
+        "Michael Mann"
+      ],
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 123 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.07,
+      "minutes": 123
+    },
+    {
+      "date": "2026-05-03",
+      "rating": 3.5,
+      "slug": "drive-2011",
+      "title": "Drive",
+      "url": "/finn_cooke_/film/drive-2011/",
+      "year": 2011,
+      "entries": 1,
+      "averageText": "Weighted average of 3.91 based on 2,192,528 ratings",
+      "cast": [
+        "Ryan Gosling",
+        "Carey Mulligan",
+        "Bryan Cranston",
+        "Albert Brooks",
+        "Oscar Isaac"
+      ],
+      "directors": [
+        "Nicolas Winding Refn"
+      ],
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 100 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.91,
+      "minutes": 100
+    },
+    {
+      "date": "2026-05-03",
+      "rating": 3.5,
+      "slug": "blade-runner-2049",
+      "title": "Blade Runner 2049",
+      "url": "/finn_cooke_/film/blade-runner-2049/",
+      "year": 2017,
+      "entries": 1,
+      "averageText": "Weighted average of 4.10 based on 2,457,375 ratings",
+      "cast": [
+        "Ryan Gosling",
+        "Harrison Ford",
+        "Ana de Armas",
+        "Dave Bautista",
+        "Robin Wright"
+      ],
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "genres": [
+        "Science Fiction",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 164 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.1,
+      "minutes": 164
+    },
+    {
+      "date": "2026-05-03",
+      "rating": 2.5,
+      "slug": "hoppers",
+      "title": "Hoppers",
+      "url": "/finn_cooke_/film/hoppers/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 3.68 based on 1,034,306 ratings",
+      "cast": [
+        "Piper Curda",
+        "Bobby Moynihan",
+        "Jon Hamm",
+        "Kathy Najimy",
+        "Dave Franco"
+      ],
+      "directors": [
+        "Daniel Chong"
+      ],
+      "genres": [
+        "Science Fiction",
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 104 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.68,
+      "minutes": 104
+    },
+    {
+      "date": "2026-05-01",
+      "rating": 2,
+      "slug": "no-strings-attached",
+      "title": "No Strings Attached",
+      "url": "/finn_cooke_/film/no-strings-attached/",
+      "year": 2011,
+      "entries": 1,
+      "averageText": "Weighted average of 2.83 based on 292,805 ratings",
+      "cast": [
+        "Natalie Portman",
+        "Ashton Kutcher",
+        "Kevin Kline",
+        "Cary Elwes",
+        "Greta Gerwig"
+      ],
+      "directors": [
+        "Ivan Reitman"
+      ],
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 107 mins   More at IMDb TMDB  Report this page  ",
+      "average": 2.83,
+      "minutes": 107
+    },
+    {
+      "date": "2026-05-01",
+      "rating": 4.5,
+      "slug": "sicario-2015",
+      "title": "Sicario",
+      "url": "/finn_cooke_/film/sicario-2015/",
+      "year": 2015,
+      "entries": 1,
+      "averageText": "Weighted average of 4.01 based on 1,086,039 ratings",
+      "cast": [
+        "Emily Blunt",
+        "Benicio del Toro",
+        "Josh Brolin",
+        "Victor Garber",
+        "Jon Bernthal"
+      ],
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "genres": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 122 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.01,
+      "minutes": 122
+    },
+    {
+      "date": "2026-04-28",
+      "rating": 4,
+      "slug": "little-miss-sunshine",
+      "title": "Little Miss Sunshine",
+      "url": "/finn_cooke_/film/little-miss-sunshine/",
+      "year": 2006,
+      "entries": 1,
+      "averageText": "Weighted average of 4.22 based on 2,626,229 ratings",
+      "cast": [
+        "Greg Kinnear",
+        "Toni Collette",
+        "Steve Carell",
+        "Paul Dano",
+        "Abigail Breslin"
+      ],
+      "directors": [
+        "Valerie Faris",
+        "Jonathan Dayton"
+      ],
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 102 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.22,
+      "minutes": 102
+    },
+    {
+      "date": "2026-04-26",
+      "rating": 3.5,
+      "slug": "kids",
+      "title": "Kids",
+      "url": "/finn_cooke_/film/kids/",
+      "year": 1995,
+      "entries": 1,
+      "averageText": "Weighted average of 3.33 based on 270,232 ratings",
+      "cast": [
+        "Leo Fitzpatrick",
+        "Justin Pierce",
+        "Chloë Sevigny",
+        "Rosario Dawson",
+        "Yakira Peguero"
+      ],
+      "directors": [
+        "Larry Clark"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 91 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.33,
+      "minutes": 91
+    },
+    {
+      "date": "2026-04-12",
+      "rating": 1.5,
+      "slug": "demolition",
+      "title": "Demolition",
+      "url": "/finn_cooke_/film/demolition/",
+      "year": 2015,
+      "entries": 1,
+      "averageText": "Weighted average of 3.70 based on 467,371 ratings",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Naomi Watts",
+        "Chris Cooper",
+        "Judah Lewis",
+        "C.J. Wilson"
+      ],
+      "directors": [
+        "Jean-Marc Vallée"
+      ],
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 101 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.7,
+      "minutes": 101
+    },
+    {
+      "date": "2026-04-12",
+      "rating": 4,
+      "slug": "the-drama",
+      "title": "The Drama",
+      "url": "/finn_cooke_/film/the-drama/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 3.62 based on 3,183,518 ratings",
+      "cast": [
+        "Zendaya",
+        "Robert Pattinson",
+        "Alana Haim",
+        "Mamoudou Athie",
+        "Hailey Benton Gates"
+      ],
+      "directors": [
+        "Kristoffer Borgli"
+      ],
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 105 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.62,
+      "minutes": 105
+    },
+    {
+      "date": "2026-04-10",
+      "rating": 3.5,
+      "slug": "27-dresses",
+      "title": "27 Dresses",
+      "url": "/finn_cooke_/film/27-dresses/",
+      "year": 2008,
+      "entries": 1,
+      "averageText": "Weighted average of 3.50 based on 1,126,097 ratings",
+      "cast": [
+        "Katherine Heigl",
+        "James Marsden",
+        "Malin Åkerman",
+        "Judy Greer",
+        "Edward Burns"
+      ],
+      "directors": [
+        "Anne Fletcher"
+      ],
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 111 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.5,
+      "minutes": 111
+    },
+    {
+      "date": "2026-04-01",
+      "rating": 3.5,
+      "slug": "midnight-run",
+      "title": "Midnight Run",
+      "url": "/finn_cooke_/film/midnight-run/",
+      "year": 1988,
+      "entries": 1,
+      "averageText": "Weighted average of 3.88 based on 133,986 ratings",
+      "cast": [
+        "Robert De Niro",
+        "Charles Grodin",
+        "Yaphet Kotto",
+        "John Ashton",
+        "Dennis Farina"
+      ],
+      "directors": [
+        "Martin Brest"
+      ],
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 126 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.88,
+      "minutes": 126
+    },
+    {
+      "date": "2026-03-30",
+      "rating": 4.5,
+      "slug": "project-hail-mary",
+      "title": "Project Hail Mary",
+      "url": "/finn_cooke_/film/project-hail-mary/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 4.31 based on 4,902,521 ratings",
+      "cast": [
+        "Ryan Gosling",
+        "James Ortiz",
+        "Sandra Hüller",
+        "Lionel Boyce",
+        "Milana Vayntrub"
+      ],
+      "directors": [
+        "Phil Lord",
+        "Christopher Miller"
+      ],
+      "genres": [
+        "Comedy",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/1/1/2/8/8/611288-project-hail-mary-0-230-0-345-crop.jpg?v=ac31b6ec03",
+      "runtime": " 156 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.31,
+      "minutes": 156
+    },
+    {
+      "date": "2026-03-28",
+      "rating": 3.5,
+      "slug": "scent-of-a-woman",
+      "title": "Scent of a Woman",
+      "url": "/finn_cooke_/film/scent-of-a-woman/",
+      "year": 1992,
+      "entries": 1,
+      "averageText": "Weighted average of 3.98 based on 550,761 ratings",
+      "cast": [
+        "Al Pacino",
+        "Chris O'Donnell",
+        "James Rebhorn",
+        "Gabrielle Anwar",
+        "Philip Seymour Hoffman"
+      ],
+      "directors": [
+        "Martin Brest"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 156 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.98,
+      "minutes": 156
+    },
+    {
+      "date": "2026-03-25",
+      "rating": 4,
+      "slug": "enemy",
+      "title": "Enemy",
+      "url": "/finn_cooke_/film/enemy/",
+      "year": 2013,
+      "entries": 1,
+      "averageText": "Weighted average of 3.53 based on 674,182 ratings",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Mélanie Laurent",
+        "Sarah Gadon",
+        "Isabella Rossellini",
+        "Joshua Peace"
+      ],
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 91 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.53,
+      "minutes": 91
+    },
+    {
+      "date": "2026-03-24",
+      "rating": 4,
+      "slug": "the-phoenician-scheme",
+      "title": "The Phoenician Scheme",
+      "url": "/finn_cooke_/film/the-phoenician-scheme/",
+      "year": 2025,
+      "entries": 1,
+      "averageText": "Weighted average of 3.54 based on 750,695 ratings",
+      "cast": [
+        "Benicio del Toro",
+        "Mia Threapleton",
+        "Michael Cera",
+        "Riz Ahmed",
+        "Tom Hanks"
+      ],
+      "directors": [
+        "Wes Anderson"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Thriller"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/2/5/0/4/7/1025047-the-phoenician-scheme-0-230-0-345-crop.jpg?v=606059b69f",
+      "runtime": " 102 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.54,
+      "minutes": 102
+    },
+    {
+      "date": "2026-03-22",
+      "rating": 4.5,
+      "slug": "stand-by-me",
+      "title": "Stand by Me",
+      "url": "/finn_cooke_/film/stand-by-me/",
+      "year": 1986,
+      "entries": 1,
+      "averageText": "Weighted average of 4.20 based on 1,436,384 ratings",
+      "cast": [
+        "Wil Wheaton",
+        "River Phoenix",
+        "Corey Feldman",
+        "Jerry O'Connell",
+        "Kiefer Sutherland"
+      ],
+      "directors": [
+        "Rob Reiner"
+      ],
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/8/2/1/51821-stand-by-me-0-230-0-345-crop.jpg?v=b3163b5def",
+      "runtime": " 89 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.2,
+      "minutes": 89
+    },
+    {
+      "date": "2026-03-22",
+      "rating": 3,
+      "slug": "moonrise-kingdom",
+      "title": "Moonrise Kingdom",
+      "url": "/finn_cooke_/film/moonrise-kingdom/",
+      "year": 2012,
+      "entries": 1,
+      "averageText": "Weighted average of 4.03 based on 1,148,770 ratings",
+      "cast": [
+        "Jared Gilman",
+        "Kara Hayward",
+        "Bruce Willis",
+        "Edward Norton",
+        "Bill Murray"
+      ],
+      "directors": [
+        "Wes Anderson"
+      ],
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 94 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.03,
+      "minutes": 94
+    },
+    {
+      "date": "2026-03-22",
+      "rating": 4.5,
+      "slug": "stronger",
+      "title": "Stronger",
+      "url": "/finn_cooke_/film/stronger/",
+      "year": 2017,
+      "entries": 1,
+      "averageText": "Weighted average of 3.50 based on 100,141 ratings",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Tatiana Maslany",
+        "Miranda Richardson",
+        "Richard Lane Jr.",
+        "Nate Richman"
+      ],
+      "directors": [
+        "David Gordon Green"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 119 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.5,
+      "minutes": 119
+    },
+    {
+      "date": "2026-03-21",
+      "rating": 4.5,
+      "slug": "500-days-of-summer",
+      "title": "(500) Days of Summer",
+      "url": "/finn_cooke_/film/500-days-of-summer/",
+      "year": 2009,
+      "entries": 1,
+      "averageText": "Weighted average of 3.65 based on 3,570,270 ratings",
+      "cast": [
+        "Joseph Gordon-Levitt",
+        "Zooey Deschanel",
+        "Geoffrey Arend",
+        "Chloë Grace Moretz",
+        "Matthew Gray Gubler"
+      ],
+      "directors": [
+        "Marc Webb"
+      ],
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 95 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.65,
+      "minutes": 95
+    },
+    {
+      "date": "2026-03-21",
+      "rating": 3,
+      "slug": "blue-valentine",
+      "title": "Blue Valentine",
+      "url": "/finn_cooke_/film/blue-valentine/",
+      "year": 2010,
+      "entries": 1,
+      "averageText": "Weighted average of 3.78 based on 591,791 ratings",
+      "cast": [
+        "Ryan Gosling",
+        "Michelle Williams",
+        "John Doman",
+        "Mike Vogel",
+        "Ben Shenkman"
+      ],
+      "directors": [
+        "Derek Cianfrance"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 112 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.78,
+      "minutes": 112
+    },
+    {
+      "date": "2026-03-21",
+      "rating": 4,
+      "slug": "10-things-i-hate-about-you",
+      "title": "10 Things I Hate About You",
+      "url": "/finn_cooke_/film/10-things-i-hate-about-you/",
+      "year": 1999,
+      "entries": 1,
+      "averageText": "Weighted average of 4.07 based on 4,719,178 ratings",
+      "cast": [
+        "Heath Ledger",
+        "Julia Stiles",
+        "Joseph Gordon-Levitt",
+        "Larisa Oleynik",
+        "David Krumholtz"
+      ],
+      "directors": [
+        "Gil Junger"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/0/4/7/49047-10-things-i-hate-about-you-0-230-0-345-crop.jpg?v=55ccac3542",
+      "runtime": " 97 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.07,
+      "minutes": 97
+    },
+    {
+      "date": "2026-03-21",
+      "rating": 2.5,
+      "slug": "peaky-blinders-the-immortal-man",
+      "title": "Peaky Blinders: The Immortal Man",
+      "url": "/finn_cooke_/film/peaky-blinders-the-immortal-man/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 3.12 based on 329,583 ratings",
+      "cast": [
+        "Cillian Murphy",
+        "Barry Keoghan",
+        "Rebecca Ferguson",
+        "Tim Roth",
+        "Stephen Graham"
+      ],
+      "directors": [
+        "Tom Harper"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 112 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.12,
+      "minutes": 112
+    },
+    {
+      "date": "2026-03-16",
+      "rating": 1,
+      "slug": "lost-in-translation",
+      "title": "Lost in Translation",
+      "url": "/finn_cooke_/film/lost-in-translation/",
+      "year": 2003,
+      "entries": 1,
+      "averageText": "Weighted average of 3.74 based on 1,664,306 ratings",
+      "cast": [
+        "Bill Murray",
+        "Scarlett Johansson",
+        "Giovanni Ribisi",
+        "Anna Faris",
+        "Akiko Takeshita"
+      ],
+      "directors": [
+        "Sofia Coppola"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 102 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.74,
+      "minutes": 102
+    },
+    {
+      "date": "2026-03-14",
+      "rating": 4.5,
+      "slug": "train-dreams",
+      "title": "Train Dreams",
+      "url": "/finn_cooke_/film/train-dreams/",
+      "year": 2025,
+      "entries": 1,
+      "averageText": "Weighted average of 4.08 based on 780,230 ratings",
+      "cast": [
+        "Joel Edgerton",
+        "Felicity Jones",
+        "Nathaniel Arcand",
+        "Clifton Collins Jr.",
+        "John Diehl"
+      ],
+      "directors": [
+        "Clint Bentley"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 102 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.08,
+      "minutes": 102
+    },
+    {
+      "date": "2026-03-14",
+      "rating": 3,
+      "slug": "wuthering-heights-2026",
+      "title": "Wuthering Heights",
+      "url": "/finn_cooke_/film/wuthering-heights-2026/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 2.74 based on 1,632,084 ratings",
+      "cast": [
+        "Margot Robbie",
+        "Jacob Elordi",
+        "Hong Chau",
+        "Shazad Latif",
+        "Alison Oliver"
+      ],
+      "directors": [
+        "Emerald Fennell"
+      ],
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 136 mins   More at IMDb TMDB  Report this page  ",
+      "average": 2.74,
+      "minutes": 136
+    },
+    {
+      "date": "2026-03-13",
+      "rating": 2.5,
+      "slug": "magnolia",
+      "title": "Magnolia",
+      "url": "/finn_cooke_/film/magnolia/",
+      "year": 1999,
+      "entries": 1,
+      "averageText": "Weighted average of 4.23 based on 679,986 ratings",
+      "cast": [
+        "Tom Cruise",
+        "Philip Baker Hall",
+        "Philip Seymour Hoffman",
+        "Julianne Moore",
+        "William H. Macy"
+      ],
+      "directors": [
+        "Paul Thomas Anderson"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 189 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.23,
+      "minutes": 189
+    },
+    {
+      "date": "2026-03-11",
+      "rating": 4,
+      "slug": "the-nice-guys",
+      "title": "The Nice Guys",
+      "url": "/finn_cooke_/film/the-nice-guys/",
+      "year": 2016,
+      "entries": 1,
+      "averageText": "Weighted average of 3.83 based on 1,409,660 ratings",
+      "cast": [
+        "Russell Crowe",
+        "Ryan Gosling",
+        "Angourie Rice",
+        "Matt Bomer",
+        "Margaret Qualley"
+      ],
+      "directors": [
+        "Shane Black"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 116 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.83,
+      "minutes": 116
+    },
+    {
+      "date": "2026-03-09",
+      "rating": 1.5,
+      "slug": "punch-drunk-love",
+      "title": "Punch-Drunk Love",
+      "url": "/finn_cooke_/film/punch-drunk-love/",
+      "year": 2002,
+      "entries": 1,
+      "averageText": "Weighted average of 3.96 based on 780,449 ratings",
+      "cast": [
+        "Adam Sandler",
+        "Emily Watson",
+        "Philip Seymour Hoffman",
+        "Luis Guzmán",
+        "Mary Lynn Rajskub"
+      ],
+      "directors": [
+        "Paul Thomas Anderson"
+      ],
+      "genres": [
+        "Drama",
+        "Romance",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 96 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.96,
+      "minutes": 96
+    },
+    {
+      "date": "2026-03-08",
+      "rating": 5,
+      "slug": "before-midnight",
+      "title": "Before Midnight",
+      "url": "/finn_cooke_/film/before-midnight/",
+      "year": 2013,
+      "entries": 1,
+      "averageText": "Weighted average of 4.00 based on 625,651 ratings",
+      "cast": [
+        "Ethan Hawke",
+        "Julie Delpy",
+        "Seamus Davey-Fitzpatrick",
+        "Jennifer Prior",
+        "Charlotte Prior"
+      ],
+      "directors": [
+        "Richard Linklater"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 109 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4,
+      "minutes": 109
+    },
+    {
+      "date": "2026-03-08",
+      "rating": 2,
+      "slug": "the-master-2012",
+      "title": "The Master",
+      "url": "/finn_cooke_/film/the-master-2012/",
+      "year": 2012,
+      "entries": 1,
+      "averageText": "Weighted average of 3.97 based on 509,004 ratings",
+      "cast": [
+        "Joaquin Phoenix",
+        "Philip Seymour Hoffman",
+        "Amy Adams",
+        "Rami Malek",
+        "Laura Dern"
+      ],
+      "directors": [
+        "Paul Thomas Anderson"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 137 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.97,
+      "minutes": 137
+    },
+    {
+      "date": "2026-03-08",
+      "rating": 4.5,
+      "slug": "the-pianist",
+      "title": "The Pianist",
+      "url": "/finn_cooke_/film/the-pianist/",
+      "year": 2002,
+      "entries": 1,
+      "averageText": "Weighted average of 4.41 based on 1,438,706 ratings",
+      "cast": [
+        "Adrien Brody",
+        "Thomas Kretschmann",
+        "Frank Finlay",
+        "Maureen Lipman",
+        "Emilia Fox"
+      ],
+      "directors": [
+        "Roman Polanski"
+      ],
+      "genres": [
+        "War",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 150 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.41,
+      "minutes": 150
+    },
+    {
+      "date": "2026-03-08",
+      "rating": 4.5,
+      "slug": "se7en",
+      "title": "Se7en",
+      "url": "/finn_cooke_/film/se7en/",
+      "year": 1995,
+      "entries": 1,
+      "averageText": "Weighted average of 4.39 based on 4,237,325 ratings",
+      "cast": [
+        "Morgan Freeman",
+        "Brad Pitt",
+        "Gwyneth Paltrow",
+        "Kevin Spacey",
+        "John Cassini"
+      ],
+      "directors": [
+        "David Fincher"
+      ],
+      "genres": [
+        "Mystery",
+        "Crime",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 127 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.39,
+      "minutes": 127
+    },
+    {
+      "date": "2026-03-07",
+      "rating": 4,
+      "slug": "phantom-thread",
+      "title": "Phantom Thread",
+      "url": "/finn_cooke_/film/phantom-thread/",
+      "year": 2017,
+      "entries": 1,
+      "averageText": "Weighted average of 4.17 based on 708,196 ratings",
+      "cast": [
+        "Daniel Day-Lewis",
+        "Vicky Krieps",
+        "Lesley Manville",
+        "Camilla Rutherford",
+        "Gina McKee"
+      ],
+      "directors": [
+        "Paul Thomas Anderson"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 130 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.17,
+      "minutes": 130
+    },
+    {
+      "date": "2026-03-07",
+      "rating": 4,
+      "slug": "american-graffiti",
+      "title": "American Graffiti",
+      "url": "/finn_cooke_/film/american-graffiti/",
+      "year": 1973,
+      "entries": 1,
+      "averageText": "Weighted average of 3.73 based on 158,433 ratings",
+      "cast": [
+        "Richard Dreyfuss",
+        "Ron Howard",
+        "Paul Le Mat",
+        "Charles Martin Smith",
+        "Cindy Williams"
+      ],
+      "directors": [
+        "George Lucas"
+      ],
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 112 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.73,
+      "minutes": 112
+    },
+    {
+      "date": "2026-03-07",
+      "rating": 4.5,
+      "slug": "the-insider",
+      "title": "The Insider",
+      "url": "/finn_cooke_/film/the-insider/",
+      "year": 1999,
+      "entries": 1,
+      "averageText": "Weighted average of 4.10 based on 158,449 ratings",
+      "cast": [
+        "Al Pacino",
+        "Russell Crowe",
+        "Christopher Plummer",
+        "Diane Venora",
+        "Philip Baker Hall"
+      ],
+      "directors": [
+        "Michael Mann"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 158 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.1,
+      "minutes": 158
+    },
+    {
+      "date": "2026-03-07",
+      "rating": 4,
+      "slug": "la-confidential",
+      "title": "L.A. Confidential",
+      "url": "/finn_cooke_/film/la-confidential/",
+      "year": 1997,
+      "entries": 1,
+      "averageText": "Weighted average of 4.10 based on 461,506 ratings",
+      "cast": [
+        "Kevin Spacey",
+        "Russell Crowe",
+        "Guy Pearce",
+        "James Cromwell",
+        "Kim Basinger"
+      ],
+      "directors": [
+        "Curtis Hanson"
+      ],
+      "genres": [
+        "Mystery",
+        "Crime",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 138 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.1,
+      "minutes": 138
+    },
+    {
+      "date": "2026-02-23",
+      "rating": 4.5,
+      "slug": "goodfellas",
+      "title": "GoodFellas",
+      "url": "/finn_cooke_/film/goodfellas/",
+      "year": 1990,
+      "entries": 1,
+      "averageText": "Weighted average of 4.46 based on 2,467,582 ratings",
+      "cast": [
+        "Robert De Niro",
+        "Ray Liotta",
+        "Joe Pesci",
+        "Lorraine Bracco",
+        "Paul Sorvino"
+      ],
+      "directors": [
+        "Martin Scorsese"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 145 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.46,
+      "minutes": 145
+    },
+    {
+      "date": "2026-02-21",
+      "rating": 3.5,
+      "slug": "crime-101",
+      "title": "Crime 101",
+      "url": "/finn_cooke_/film/crime-101/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 3.09 based on 306,334 ratings",
+      "cast": [
+        "Chris Hemsworth",
+        "Mark Ruffalo",
+        "Halle Berry",
+        "Barry Keoghan",
+        "Monica Barbaro"
+      ],
+      "directors": [
+        "Bart Layton"
+      ],
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 141 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.09,
+      "minutes": 141
+    },
+    {
+      "date": "2026-02-21",
+      "rating": 4.5,
+      "slug": "uncut-gems",
+      "title": "Uncut Gems",
+      "url": "/finn_cooke_/film/uncut-gems/",
+      "year": 2019,
+      "entries": 1,
+      "averageText": "Weighted average of 3.96 based on 1,861,894 ratings",
+      "cast": [
+        "Adam Sandler",
+        "LaKeith Stanfield",
+        "Julia Fox",
+        "Kevin Garnett",
+        "Idina Menzel"
+      ],
+      "directors": [
+        "Josh Safdie",
+        "Benny Safdie"
+      ],
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 136 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.96,
+      "minutes": 136
+    },
+    {
+      "date": "2026-02-20",
+      "rating": 5,
+      "slug": "detachment",
+      "title": "Detachment",
+      "url": "/finn_cooke_/film/detachment/",
+      "year": 2011,
+      "entries": 1,
+      "averageText": "Weighted average of 3.91 based on 268,947 ratings",
+      "cast": [
+        "Adrien Brody",
+        "Marcia Gay Harden",
+        "James Caan",
+        "Christina Hendricks",
+        "Lucy Liu"
+      ],
+      "directors": [
+        "Tony Kaye"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 98 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.91,
+      "minutes": 98
+    },
+    {
+      "date": "2026-02-20",
+      "rating": 5,
+      "slug": "incendies",
+      "title": "Incendies",
+      "url": "/finn_cooke_/film/incendies/",
+      "year": 2010,
+      "entries": 1,
+      "averageText": "Weighted average of 4.46 based on 723,129 ratings",
+      "cast": [
+        "Lubna Azabal",
+        "Mélissa Désormeaux-Poulin",
+        "Maxim Gaudette",
+        "Rémy Girard",
+        "Allen Altman"
+      ],
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "genres": [
+        "Mystery",
+        "Drama",
+        "War"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 131 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.46,
+      "minutes": 131
+    },
+    {
+      "date": "2026-02-16",
+      "rating": 4,
+      "slug": "the-singers-2025",
+      "title": "The Singers",
+      "url": "/finn_cooke_/film/the-singers-2025/",
+      "year": 2025,
+      "entries": 1,
+      "averageText": "Weighted average of 3.63 based on 67,297 ratings",
+      "cast": [
+        "Michael Young",
+        "Chris Smither",
+        "Will Harrington",
+        "Judah Kelly",
+        "Matt Corcoran"
+      ],
+      "directors": [
+        "Sam A. Davis"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 18 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.63,
+      "minutes": 18
+    },
+    {
+      "date": "2026-02-16",
+      "rating": 4.5,
+      "slug": "before-sunset",
+      "title": "Before Sunset",
+      "url": "/finn_cooke_/film/before-sunset/",
+      "year": 2004,
+      "entries": 1,
+      "averageText": "Weighted average of 4.31 based on 1,019,979 ratings",
+      "cast": [
+        "Ethan Hawke",
+        "Julie Delpy",
+        "Vernon Dobtcheff",
+        "Louise Lemoine Torrès",
+        "Rodolphe Pauly"
+      ],
+      "directors": [
+        "Richard Linklater"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 80 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.31,
+      "minutes": 80
+    },
+    {
+      "date": "2026-02-15",
+      "rating": 5,
+      "slug": "before-sunrise",
+      "title": "Before Sunrise",
+      "url": "/finn_cooke_/film/before-sunrise/",
+      "year": 1995,
+      "entries": 1,
+      "averageText": "Weighted average of 4.29 based on 1,692,041 ratings",
+      "cast": [
+        "Ethan Hawke",
+        "Julie Delpy",
+        "Andrea Eckert",
+        "Hanno Pöschl",
+        "Karl Bruckschwaiger"
+      ],
+      "directors": [
+        "Richard Linklater"
+      ],
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 101 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.29,
+      "minutes": 101
+    },
+    {
+      "date": "2026-02-15",
+      "rating": 4,
+      "slug": "the-grand-budapest-hotel",
+      "title": "The Grand Budapest Hotel",
+      "url": "/finn_cooke_/film/the-grand-budapest-hotel/",
+      "year": 2014,
+      "entries": 1,
+      "averageText": "Weighted average of 4.23 based on 3,601,601 ratings",
+      "cast": [
+        "Ralph Fiennes",
+        "F. Murray Abraham",
+        "Tony Revolori",
+        "Adrien Brody",
+        "Willem Dafoe"
+      ],
+      "directors": [
+        "Wes Anderson"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/5/1/1/3/95113-the-grand-budapest-hotel-0-230-0-345-crop.jpg?v=6ac71cf4ba",
+      "runtime": " 100 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.23,
+      "minutes": 100
+    },
+    {
+      "date": "2026-02-15",
+      "rating": 3,
+      "slug": "aftersun",
+      "title": "Aftersun",
+      "url": "/finn_cooke_/film/aftersun/",
+      "year": 2022,
+      "entries": 1,
+      "averageText": "Weighted average of 4.21 based on 1,767,154 ratings",
+      "cast": [
+        "Paul Mescal",
+        "Frankie Corio",
+        "Brooklyn Toulson",
+        "Celia Rowlson-Hall",
+        "Sally Messham"
+      ],
+      "directors": [
+        "Charlotte Wells"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 101 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.21,
+      "minutes": 101
+    },
+    {
+      "date": "2026-02-15",
+      "rating": 2.5,
+      "slug": "vertigo",
+      "title": "Vertigo",
+      "url": "/finn_cooke_/film/vertigo/",
+      "year": 1958,
+      "entries": 1,
+      "averageText": "Weighted average of 4.21 based on 905,499 ratings",
+      "cast": [
+        "James Stewart",
+        "Kim Novak",
+        "Barbara Bel Geddes",
+        "Tom Helmore",
+        "Henry Jones"
+      ],
+      "directors": [
+        "Alfred Hitchcock"
+      ],
+      "genres": [
+        "Thriller",
+        "Romance",
+        "Mystery"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 128 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.21,
+      "minutes": 128
+    },
+    {
+      "date": "2026-02-15",
+      "rating": 3,
+      "slug": "fargo",
+      "title": "Fargo",
+      "url": "/finn_cooke_/film/fargo/",
+      "year": 1996,
+      "entries": 1,
+      "averageText": "Weighted average of 4.12 based on 1,553,325 ratings",
+      "cast": [
+        "Frances McDormand",
+        "William H. Macy",
+        "Steve Buscemi",
+        "Peter Stormare",
+        "Harve Presnell"
+      ],
+      "directors": [
+        "Joel Coen"
+      ],
+      "genres": [
+        "Crime",
+        "Comedy",
+        "Drama",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 98 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.12,
+      "minutes": 98
+    },
+    {
+      "date": "2026-02-14",
+      "rating": 3.5,
+      "slug": "plus-one-2019",
+      "title": "Plus One",
+      "url": "/finn_cooke_/film/plus-one-2019/",
+      "year": 2019,
+      "entries": 1,
+      "averageText": "Weighted average of 3.40 based on 121,631 ratings",
+      "cast": [
+        "Jack Quaid",
+        "Maya Erskine",
+        "Beck Bennett",
+        "Ed Begley Jr.",
+        "Rosalind Chao"
+      ],
+      "directors": [
+        "Jeff Chan",
+        "Andrew Rhymer"
+      ],
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 98 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.4,
+      "minutes": 98
+    },
+    {
+      "date": "2026-02-14",
+      "rating": 3,
+      "slug": "fools-gold-2008",
+      "title": "Fool’s Gold",
+      "url": "/finn_cooke_/film/fools-gold-2008/",
+      "year": 2008,
+      "entries": 1,
+      "averageText": "Weighted average of 2.76 based on 86,123 ratings",
+      "cast": [
+        "Matthew McConaughey",
+        "Kate Hudson",
+        "Donald Sutherland",
+        "Alexis Dziena",
+        "Ewen Bremner"
+      ],
+      "directors": [
+        "Andy Tennant"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Romance"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 112 mins   More at IMDb TMDB  Report this page  ",
+      "average": 2.76,
+      "minutes": 112
+    },
+    {
+      "date": "2026-02-14",
+      "rating": 4,
+      "slug": "pretty-woman",
+      "title": "Pretty Woman",
+      "url": "/finn_cooke_/film/pretty-woman/",
+      "year": 1990,
+      "entries": 1,
+      "averageText": "Weighted average of 3.73 based on 1,423,337 ratings",
+      "cast": [
+        "Julia Roberts",
+        "Richard Gere",
+        "Ralph Bellamy",
+        "Jason Alexander",
+        "Laura San Giacomo"
+      ],
+      "directors": [
+        "Garry Marshall"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 120 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.73,
+      "minutes": 120
+    },
+    {
+      "date": "2026-02-14",
+      "rating": 4,
+      "slug": "when-harry-met-sally",
+      "title": "When Harry Met Sally…",
+      "url": "/finn_cooke_/film/when-harry-met-sally/",
+      "year": 1989,
+      "entries": 1,
+      "averageText": "Weighted average of 4.06 based on 1,404,689 ratings",
+      "cast": [
+        "Billy Crystal",
+        "Meg Ryan",
+        "Carrie Fisher",
+        "Bruno Kirby",
+        "Steven Ford"
+      ],
+      "directors": [
+        "Rob Reiner"
+      ],
+      "genres": [
+        "Drama",
+        "Romance",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 96 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.06,
+      "minutes": 96
+    },
+    {
+      "date": "2026-02-14",
+      "rating": 5,
+      "slug": "notting-hill",
+      "title": "Notting Hill",
+      "url": "/finn_cooke_/film/notting-hill/",
+      "year": 1999,
+      "entries": 1,
+      "averageText": "Weighted average of 3.69 based on 1,666,357 ratings",
+      "cast": [
+        "Julia Roberts",
+        "Hugh Grant",
+        "Gina McKee",
+        "Tim McInnerny",
+        "Rhys Ifans"
+      ],
+      "directors": [
+        "Roger Michell"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 124 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.69,
+      "minutes": 124
+    },
+    {
+      "date": "2026-02-13",
+      "rating": 4.5,
+      "slug": "there-will-be-blood",
+      "title": "There Will Be Blood",
+      "url": "/finn_cooke_/film/there-will-be-blood/",
+      "year": 2007,
+      "entries": 1,
+      "averageText": "Weighted average of 4.46 based on 1,475,765 ratings",
+      "cast": [
+        "Daniel Day-Lewis",
+        "Paul Dano",
+        "Kevin J. O'Connor",
+        "Ciarán Hinds",
+        "Sydney McCallister"
+      ],
+      "directors": [
+        "Paul Thomas Anderson"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 158 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.46,
+      "minutes": 158
+    },
+    {
+      "date": "2026-02-10",
+      "rating": 4,
+      "slug": "once-upon-a-time-in-hollywood",
+      "title": "Once Upon a Time… in Hollywood",
+      "url": "/finn_cooke_/film/once-upon-a-time-in-hollywood/",
+      "year": 2019,
+      "entries": 1,
+      "averageText": "Weighted average of 3.78 based on 3,458,793 ratings",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Brad Pitt",
+        "Margot Robbie",
+        "Emile Hirsch",
+        "Margaret Qualley"
+      ],
+      "directors": [
+        "Quentin Tarantino"
+      ],
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 162 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.78,
+      "minutes": 162
+    },
+    {
+      "date": "2026-02-08",
+      "rating": 4.5,
+      "slug": "paris-texas",
+      "title": "Paris, Texas",
+      "url": "/finn_cooke_/film/paris-texas/",
+      "year": 1984,
+      "entries": 1,
+      "averageText": "Weighted average of 4.36 based on 844,054 ratings",
+      "cast": [
+        "Harry Dean Stanton",
+        "Nastassja Kinski",
+        "Dean Stockwell",
+        "Hunter Carson",
+        "Aurore Clément"
+      ],
+      "directors": [
+        "Wim Wenders"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 145 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.36,
+      "minutes": 145
+    },
+    {
+      "date": "2026-02-08",
+      "rating": 4,
+      "slug": "taxi-driver",
+      "title": "Taxi Driver",
+      "url": "/finn_cooke_/film/taxi-driver/",
+      "year": 1976,
+      "entries": 1,
+      "averageText": "Weighted average of 4.10 based on 2,679,888 ratings",
+      "cast": [
+        "Robert De Niro",
+        "Jodie Foster",
+        "Cybill Shepherd",
+        "Harvey Keitel",
+        "Peter Boyle"
+      ],
+      "directors": [
+        "Martin Scorsese"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 114 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.1,
+      "minutes": 114
+    },
+    {
+      "date": "2026-02-08",
+      "rating": 4.5,
+      "slug": "inglourious-basterds",
+      "title": "Inglourious Basterds",
+      "url": "/finn_cooke_/film/inglourious-basterds/",
+      "year": 2009,
+      "entries": 1,
+      "averageText": "Weighted average of 4.37 based on 4,140,108 ratings",
+      "cast": [
+        "Brad Pitt",
+        "Mélanie Laurent",
+        "Christoph Waltz",
+        "Eli Roth",
+        "Michael Fassbender"
+      ],
+      "directors": [
+        "Quentin Tarantino"
+      ],
+      "genres": [
+        "War",
+        "Drama",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 153 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.37,
+      "minutes": 153
+    },
+    {
+      "date": "2026-02-07",
+      "rating": 3,
+      "slug": "minions",
+      "title": "Minions",
+      "url": "/finn_cooke_/film/minions/",
+      "year": 2015,
+      "entries": 1,
+      "averageText": "Weighted average of 3.16 based on 896,505 ratings",
+      "cast": [
+        "Pierre Coffin",
+        "Sandra Bullock",
+        "Jon Hamm",
+        "Michael Keaton",
+        "Allison Janney"
+      ],
+      "directors": [
+        "Kyle Balda",
+        "Pierre Coffin"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Animation",
+        "Adventure"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 91 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.16,
+      "minutes": 91
+    },
+    {
+      "date": "2026-02-07",
+      "rating": 4,
+      "slug": "three-billboards-outside-ebbing-missouri",
+      "title": "Three Billboards Outside Ebbing, Missouri",
+      "url": "/finn_cooke_/film/three-billboards-outside-ebbing-missouri/",
+      "year": 2017,
+      "entries": 1,
+      "averageText": "Weighted average of 4.07 based on 917,321 ratings",
+      "cast": [
+        "Frances McDormand",
+        "Woody Harrelson",
+        "Sam Rockwell",
+        "Abbie Cornish",
+        "Lucas Hedges"
+      ],
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 115 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.07,
+      "minutes": 115
+    },
+    {
+      "date": "2026-02-06",
+      "rating": 3.5,
+      "slug": "manchester-by-the-sea",
+      "title": "Manchester by the Sea",
+      "url": "/finn_cooke_/film/manchester-by-the-sea/",
+      "year": 2016,
+      "entries": 1,
+      "averageText": "Weighted average of 4.14 based on 1,240,598 ratings",
+      "cast": [
+        "Casey Affleck",
+        "Lucas Hedges",
+        "Michelle Williams",
+        "Kyle Chandler",
+        "C.J. Wilson"
+      ],
+      "directors": [
+        "Kenneth Lonergan"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/i7/li/tp/62/i0t7F6b4R1wURRESAiw9VJNuVoV-0-230-0-345-crop.jpg?v=65942464ea",
+      "runtime": " 138 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.14,
+      "minutes": 138
+    },
+    {
+      "date": "2026-02-04",
+      "rating": 5,
+      "slug": "the-game",
+      "title": "The Game",
+      "url": "/finn_cooke_/film/the-game/",
+      "year": 1997,
+      "entries": 1,
+      "averageText": "Weighted average of 3.83 based on 720,759 ratings",
+      "cast": [
+        "Michael Douglas",
+        "Sean Penn",
+        "Deborah Kara Unger",
+        "James Rebhorn",
+        "Peter Donat"
+      ],
+      "directors": [
+        "David Fincher"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Mystery"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 129 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.83,
+      "minutes": 129
+    },
+    {
+      "date": "2026-02-02",
+      "rating": 4.5,
+      "slug": "the-sixth-sense",
+      "title": "The Sixth Sense",
+      "url": "/finn_cooke_/film/the-sixth-sense/",
+      "year": 1999,
+      "entries": 1,
+      "averageText": "Weighted average of 4.12 based on 1,792,106 ratings",
+      "cast": [
+        "Bruce Willis",
+        "Haley Joel Osment",
+        "Toni Collette",
+        "Olivia Williams",
+        "Trevor Morgan"
+      ],
+      "directors": [
+        "M. Night Shyamalan"
+      ],
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Horror",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 107 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.12,
+      "minutes": 107
+    },
+    {
+      "date": "2026-02-01",
+      "rating": 4,
+      "slug": "reservoir-dogs",
+      "title": "Reservoir Dogs",
+      "url": "/finn_cooke_/film/reservoir-dogs/",
+      "year": 1992,
+      "entries": 1,
+      "averageText": "Weighted average of 4.13 based on 1,787,339 ratings",
+      "cast": [
+        "Harvey Keitel",
+        "Tim Roth",
+        "Michael Madsen",
+        "Chris Penn",
+        "Steve Buscemi"
+      ],
+      "directors": [
+        "Quentin Tarantino"
+      ],
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 99 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.13,
+      "minutes": 99
+    },
+    {
+      "date": "2026-02-01",
+      "rating": 4,
+      "slug": "gone-girl",
+      "title": "Gone Girl",
+      "url": "/finn_cooke_/film/gone-girl/",
+      "year": 2014,
+      "entries": 1,
+      "averageText": "Weighted average of 4.07 based on 3,434,977 ratings",
+      "cast": [
+        "Ben Affleck",
+        "Rosamund Pike",
+        "Neil Patrick Harris",
+        "Tyler Perry",
+        "Carrie Coon"
+      ],
+      "directors": [
+        "David Fincher"
+      ],
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 149 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.07,
+      "minutes": 149
+    },
+    {
+      "date": "2026-02-01",
+      "rating": 3.5,
+      "slug": "casino",
+      "title": "Casino",
+      "url": "/finn_cooke_/film/casino/",
+      "year": 1995,
+      "entries": 1,
+      "averageText": "Weighted average of 4.22 based on 866,793 ratings",
+      "cast": [
+        "Robert De Niro",
+        "Sharon Stone",
+        "Joe Pesci",
+        "James Woods",
+        "Don Rickles"
+      ],
+      "directors": [
+        "Martin Scorsese"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 179 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.22,
+      "minutes": 179
+    },
+    {
+      "date": "2026-02-01",
+      "rating": 3.5,
+      "slug": "my-summer-of-love",
+      "title": "My Summer of Love",
+      "url": "/finn_cooke_/film/my-summer-of-love/",
+      "year": 2004,
+      "entries": 1,
+      "averageText": "Weighted average of 3.27 based on 36,223 ratings",
+      "cast": [
+        "Natalie Press",
+        "Emily Blunt",
+        "Paddy Considine",
+        "Dean Andrews",
+        "Michelle Byrne"
+      ],
+      "directors": [
+        "Paweł Pawlikowski"
+      ],
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/8/9/5/46895-my-summer-of-love-0-230-0-345-crop.jpg?v=de7c0faad5",
+      "runtime": " 87 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.27,
+      "minutes": 87
+    },
+    {
+      "date": "2026-01-31",
+      "rating": 3,
+      "slug": "the-rip-2026",
+      "title": "The Rip",
+      "url": "/finn_cooke_/film/the-rip-2026/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 3.13 based on 396,388 ratings",
+      "cast": [
+        "Matt Damon",
+        "Ben Affleck",
+        "Teyana Taylor",
+        "Steven Yeun",
+        "Catalina Sandino Moreno"
+      ],
+      "directors": [
+        "Joe Carnahan"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 113 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.13,
+      "minutes": 113
+    },
+    {
+      "date": "2026-01-31",
+      "rating": 1,
+      "slug": "agatha-christies-seven-dials",
+      "title": "Agatha Christie’s Seven Dials",
+      "url": "/finn_cooke_/film/agatha-christies-seven-dials/",
+      "year": 2026,
+      "entries": 1,
+      "averageText": "Weighted average of 2.83 based on 31,289 ratings",
+      "cast": [
+        "Mia McKenna-Bruce",
+        "Edward Bluemel",
+        "Martin Freeman",
+        "Helena Bonham Carter",
+        "Hughie O'Donnell"
+      ],
+      "directors": [
+        "Chris Sweeney"
+      ],
+      "genres": [
+        "Mystery",
+        "Drama",
+        "Crime"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 161 mins   More at IMDb TMDB  Report this page  ",
+      "average": 2.83,
+      "minutes": 161
+    },
+    {
+      "date": "2026-01-31",
+      "rating": 5,
+      "slug": "heat-1995",
+      "title": "Heat",
+      "url": "/finn_cooke_/film/heat-1995/",
+      "year": 1995,
+      "entries": 1,
+      "averageText": "Weighted average of 4.33 based on 1,381,778 ratings",
+      "cast": [
+        "Al Pacino",
+        "Robert De Niro",
+        "Val Kilmer",
+        "Jon Voight",
+        "Tom Sizemore"
+      ],
+      "directors": [
+        "Michael Mann"
+      ],
+      "genres": [
+        "Crime",
+        "Action",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 170 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.33,
+      "minutes": 170
+    },
+    {
+      "date": "2026-01-30",
+      "rating": 4.5,
+      "slug": "boogie-nights",
+      "title": "Boogie Nights",
+      "url": "/finn_cooke_/film/boogie-nights/",
+      "year": 1997,
+      "entries": 1,
+      "averageText": "Weighted average of 4.20 based on 759,985 ratings",
+      "cast": [
+        "Mark Wahlberg",
+        "Burt Reynolds",
+        "Julianne Moore",
+        "John C. Reilly",
+        "Heather Graham"
+      ],
+      "directors": [
+        "Paul Thomas Anderson"
+      ],
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 156 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.2,
+      "minutes": 156
+    },
+    {
+      "date": "2026-01-30",
+      "rating": 4,
+      "slug": "the-usual-suspects",
+      "title": "The Usual Suspects",
+      "url": "/finn_cooke_/film/the-usual-suspects/",
+      "year": 1995,
+      "entries": 1,
+      "averageText": "Weighted average of 4.08 based on 1,186,304 ratings",
+      "cast": [
+        "Stephen Baldwin",
+        "Gabriel Byrne",
+        "Benicio del Toro",
+        "Kevin Pollak",
+        "Kevin Spacey"
+      ],
+      "directors": [
+        "Bryan Singer"
+      ],
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 106 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.08,
+      "minutes": 106
+    },
+    {
+      "date": "2026-01-28",
+      "rating": 5,
+      "slug": "primal-fear",
+      "title": "Primal Fear",
+      "url": "/finn_cooke_/film/primal-fear/",
+      "year": 1996,
+      "entries": 1,
+      "averageText": "Weighted average of 4.03 based on 686,858 ratings",
+      "cast": [
+        "Richard Gere",
+        "Laura Linney",
+        "Edward Norton",
+        "John Mahoney",
+        "Alfre Woodard"
+      ],
+      "directors": [
+        "Gregory Hoblit"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 130 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.03,
+      "minutes": 130
+    },
+    {
+      "date": "2026-01-27",
+      "rating": 3,
+      "slug": "zootopia-2",
+      "title": "Zootopia 2",
+      "url": "/finn_cooke_/film/zootopia-2/",
+      "year": 2025,
+      "entries": 1,
+      "averageText": "Weighted average of 3.66 based on 2,061,171 ratings",
+      "cast": [
+        "Ginnifer Goodwin",
+        "Jason Bateman",
+        "Ke Huy Quan",
+        "Fortune Feimster",
+        "Andy Samberg"
+      ],
+      "directors": [
+        "Jared Bush",
+        "Byron Howard"
+      ],
+      "genres": [
+        "Adventure",
+        "Family",
+        "Comedy",
+        "Animation",
+        "Mystery"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 108 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.66,
+      "minutes": 108
+    },
+    {
+      "date": "2026-01-27",
+      "rating": 4.5,
+      "slug": "zodiac",
+      "title": "Zodiac",
+      "url": "/finn_cooke_/film/zodiac/",
+      "year": 2007,
+      "entries": 1,
+      "averageText": "Weighted average of 4.03 based on 2,309,122 ratings",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Mark Ruffalo",
+        "Anthony Edwards",
+        "Robert Downey Jr.",
+        "Chloë Sevigny"
+      ],
+      "directors": [
+        "David Fincher"
+      ],
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 157 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.03,
+      "minutes": 157
+    },
+    {
+      "date": "2026-01-25",
+      "rating": 4,
+      "slug": "eternal-sunshine-of-the-spotless-mind",
+      "title": "Eternal Sunshine of the Spotless Mind",
+      "url": "/finn_cooke_/film/eternal-sunshine-of-the-spotless-mind/",
+      "year": 2004,
+      "entries": 1,
+      "averageText": "Weighted average of 4.24 based on 3,980,475 ratings",
+      "cast": [
+        "Jim Carrey",
+        "Kate Winslet",
+        "Kirsten Dunst",
+        "Mark Ruffalo",
+        "Elijah Wood"
+      ],
+      "directors": [
+        "Michel Gondry"
+      ],
+      "genres": [
+        "Science Fiction",
+        "Romance",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 108 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.24,
+      "minutes": 108
+    },
+    {
+      "date": "2026-01-25",
+      "rating": 4.5,
+      "slug": "hamnet",
+      "title": "Hamnet",
+      "url": "/finn_cooke_/film/hamnet/",
+      "year": 2025,
+      "entries": 1,
+      "averageText": "Weighted average of 4.20 based on 1,826,383 ratings",
+      "cast": [
+        "Jessie Buckley",
+        "Paul Mescal",
+        "Emily Watson",
+        "Joe Alwyn",
+        "Jacobi Jupe"
+      ],
+      "directors": [
+        "Chloé Zhao"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 125 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.2,
+      "minutes": 125
+    },
+    {
+      "date": "2026-01-24",
+      "rating": 3.5,
+      "slug": "the-social-network",
+      "title": "The Social Network",
+      "url": "/finn_cooke_/film/the-social-network/",
+      "year": 2010,
+      "entries": 1,
+      "averageText": "Weighted average of 3.92 based on 2,980,091 ratings",
+      "cast": [
+        "Jesse Eisenberg",
+        "Andrew Garfield",
+        "Armie Hammer",
+        "Justin Timberlake",
+        "Rooney Mara"
+      ],
+      "directors": [
+        "David Fincher"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/nw/cm/pa/ai/sGQv3ZMZBDBnl3z42Q0mEQ5uiDe-0-230-0-345-crop.jpg?v=54ee59f7cd",
+      "runtime": " 121 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.92,
+      "minutes": 121
+    },
+    {
+      "date": "2026-01-23",
+      "rating": 3.5,
+      "slug": "the-iron-claw-2023",
+      "title": "The Iron Claw",
+      "url": "/finn_cooke_/film/the-iron-claw-2023/",
+      "year": 2023,
+      "entries": 1,
+      "averageText": "Weighted average of 4.12 based on 1,125,680 ratings",
+      "cast": [
+        "Zac Efron",
+        "Jeremy Allen White",
+        "Harris Dickinson",
+        "Stanley Simons",
+        "Holt McCallany"
+      ],
+      "directors": [
+        "Sean Durkin"
+      ],
+      "genres": [
+        "History",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 133 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.12,
+      "minutes": 133
+    },
+    {
+      "date": "2026-01-22",
+      "rating": 5,
+      "slug": "normal-people-2020",
+      "title": "Normal People",
+      "url": "/finn_cooke_/film/normal-people-2020/",
+      "year": 2020,
+      "entries": 1,
+      "averageText": "Weighted average of 4.41 based on 683,295 ratings",
+      "cast": [
+        "Paul Mescal",
+        "Daisy Edgar-Jones"
+      ],
+      "directors": [
+        "Lenny Abrahamson",
+        "Hettie Macdonald"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 342 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.41,
+      "minutes": 342
+    },
+    {
+      "date": "2026-01-19",
+      "rating": 4,
+      "slug": "true-romance",
+      "title": "True Romance",
+      "url": "/finn_cooke_/film/true-romance/",
+      "year": 1993,
+      "entries": 1,
+      "averageText": "Weighted average of 3.95 based on 340,423 ratings",
+      "cast": [
+        "Christian Slater",
+        "Patricia Arquette",
+        "Dennis Hopper",
+        "Val Kilmer",
+        "Gary Oldman"
+      ],
+      "directors": [
+        "Tony Scott"
+      ],
+      "genres": [
+        "Romance",
+        "Crime",
+        "Action"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 119 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.95,
+      "minutes": 119
+    },
+    {
+      "date": "2026-01-18",
+      "rating": 3.5,
+      "slug": "we-live-in-time",
+      "title": "We Live in Time",
+      "url": "/finn_cooke_/film/we-live-in-time/",
+      "year": 2024,
+      "entries": 1,
+      "averageText": "Weighted average of 3.68 based on 1,203,353 ratings",
+      "cast": [
+        "Andrew Garfield",
+        "Florence Pugh",
+        "Grace Delaney",
+        "Lee Braithwaite",
+        "Aoife Hinds"
+      ],
+      "directors": [
+        "John Crowley"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 108 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.68,
+      "minutes": 108
+    },
+    {
+      "date": "2026-01-18",
+      "rating": 2.5,
+      "slug": "dog-day-afternoon",
+      "title": "Dog Day Afternoon",
+      "url": "/finn_cooke_/film/dog-day-afternoon/",
+      "year": 1975,
+      "entries": 1,
+      "averageText": "Weighted average of 4.31 based on 615,461 ratings",
+      "cast": [
+        "Al Pacino",
+        "John Cazale",
+        "Charles Durning",
+        "Chris Sarandon",
+        "James Broderick"
+      ],
+      "directors": [
+        "Sidney Lumet"
+      ],
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 124 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.31,
+      "minutes": 124
+    },
+    {
+      "date": "2026-01-17",
+      "rating": 4.5,
+      "slug": "a-bronx-tale",
+      "title": "A Bronx Tale",
+      "url": "/finn_cooke_/film/a-bronx-tale/",
+      "year": 1993,
+      "entries": 1,
+      "averageText": "Weighted average of 4.17 based on 418,659 ratings",
+      "cast": [
+        "Robert De Niro",
+        "Chazz Palminteri",
+        "Lillo Brancato",
+        "Francis Capra",
+        "Taral Hicks"
+      ],
+      "directors": [
+        "Robert De Niro"
+      ],
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/9/3/2/50932-a-bronx-tale-0-230-0-345-crop.jpg?v=70eaa993de",
+      "runtime": " 121 mins   More at IMDb TMDB  Report this page  ",
+      "average": 4.17,
+      "minutes": 121
+    },
+    {
+      "date": "2026-01-05",
+      "rating": 4,
+      "slug": "green-book",
+      "title": "Green Book",
+      "url": "/finn_cooke_/film/green-book/",
+      "year": 2018,
+      "entries": 1,
+      "averageText": "Weighted average of 3.91 based on 1,382,635 ratings",
+      "cast": [
+        "Viggo Mortensen",
+        "Mahershala Ali",
+        "Linda Cardellini",
+        "Sebastian Maniscalco",
+        "Dimiter D. Marinov"
+      ],
+      "directors": [
+        "Peter Farrelly"
+      ],
+      "genres": [
+        "Drama",
+        "History",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 130 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.91,
+      "minutes": 130
+    },
+    {
+      "date": "2026-01-01",
+      "rating": 4.5,
+      "slug": "mid90s",
+      "title": "mid90s",
+      "url": "/finn_cooke_/film/mid90s/",
+      "year": 2018,
+      "entries": 1,
+      "averageText": "Weighted average of 3.83 based on 935,349 ratings",
+      "cast": [
+        "Sunny Suljic",
+        "Katherine Waterston",
+        "Lucas Hedges",
+        "Na-kel Smith",
+        "Olan Prenatt"
+      ],
+      "directors": [
+        "Jonah Hill"
+      ],
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://s.ltrbxd.com/static/img/empty-poster-230-nQeuntFa.png",
+      "runtime": " 86 mins   More at IMDb TMDB  Report this page  ",
+      "average": 3.83,
+      "minutes": 86
+    }
+  ],
+  "diary": [
+    {
+      "date": "2026-11-26",
+      "rating": 4.5,
+      "slug": "you-can-see-everything",
+      "title": "You Can See Everything",
+      "url": "/finn_cooke_/film/you-can-see-everything/",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-23",
+      "rating": 4.5,
+      "slug": "marty-supreme",
+      "title": "Marty Supreme",
+      "url": "/finn_cooke_/film/marty-supreme/1/",
+      "year": 2025
+    },
+    {
+      "date": "2026-11-10",
+      "rating": 4,
+      "slug": "the-royal-tenenbaums",
+      "title": "The Royal Tenenbaums",
+      "url": "/finn_cooke_/film/the-royal-tenenbaums/",
+      "year": 2001
+    },
+    {
+      "date": "2026-11-07",
+      "rating": 3.5,
+      "slug": "primetime-2026",
+      "title": "Primetime",
+      "url": "/finn_cooke_/film/primetime-2026/",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-02",
+      "rating": 3.5,
+      "slug": "the-proposal-2009",
+      "title": "The Proposal",
+      "url": "/finn_cooke_/film/the-proposal-2009/",
+      "year": 2009
+    },
+    {
+      "date": "2026-11-01",
+      "rating": 2.5,
+      "slug": "up-in-the-air",
+      "title": "Up in the Air",
+      "url": "/finn_cooke_/film/up-in-the-air/",
+      "year": 2009
+    },
+    {
+      "date": "2026-10-27",
+      "rating": 4.5,
+      "slug": "the-wonderful-story-of-henry-sugar",
+      "title": "The Wonderful Story of Henry Sugar",
+      "url": "/finn_cooke_/film/the-wonderful-story-of-henry-sugar/",
+      "year": 2023
+    },
+    {
+      "date": "2026-10-25",
+      "rating": 5,
+      "slug": "about-time",
+      "title": "About Time",
+      "url": "/finn_cooke_/film/about-time/1/",
+      "year": 2013
+    },
+    {
+      "date": "2026-10-25",
+      "rating": 4,
+      "slug": "the-founder",
+      "title": "The Founder",
+      "url": "/finn_cooke_/film/the-founder/",
+      "year": 2016
+    },
+    {
+      "date": "2026-10-25",
+      "rating": 2.5,
+      "slug": "blackhat",
+      "title": "Blackhat",
+      "url": "/finn_cooke_/film/blackhat/",
+      "year": 2015
+    },
+    {
+      "date": "2026-10-20",
+      "rating": 1,
+      "slug": "animals-2026",
+      "title": "Animals",
+      "url": "/finn_cooke_/film/animals-2026/",
+      "year": 2026
+    },
+    {
+      "date": "2026-10-17",
+      "rating": 3.5,
+      "slug": "sicario-day-of-the-soldado",
+      "title": "Sicario: Day of the Soldado",
+      "url": "/finn_cooke_/film/sicario-day-of-the-soldado/",
+      "year": 2018
+    },
+    {
+      "date": "2026-10-17",
+      "rating": 4,
+      "slug": "fruitvale-station",
+      "title": "Fruitvale Station",
+      "url": "/finn_cooke_/film/fruitvale-station/",
+      "year": 2013
+    },
+    {
+      "date": "2026-10-03",
+      "rating": 2.5,
+      "slug": "before-the-devil-knows-youre-dead",
+      "title": "Before the Devil Knows You’re Dead",
+      "url": "/finn_cooke_/film/before-the-devil-knows-youre-dead/",
+      "year": 2007
+    },
+    {
+      "date": "2026-10-02",
+      "rating": 4,
+      "slug": "the-ides-of-march",
+      "title": "The Ides of March",
+      "url": "/finn_cooke_/film/the-ides-of-march/",
+      "year": 2011
+    },
+    {
+      "date": "2026-10-02",
+      "rating": 3.5,
+      "slug": "game-night",
+      "title": "Game Night",
+      "url": "/finn_cooke_/film/game-night/",
+      "year": 2018
+    },
+    {
+      "date": "2026-10-02",
+      "rating": 1.5,
+      "slug": "unabomber-2026",
+      "title": "Unabomber",
+      "url": "/finn_cooke_/film/unabomber-2026/",
+      "year": 2026
+    },
+    {
+      "date": "2026-09-27",
+      "rating": 3,
+      "slug": "nocturnal-animals",
+      "title": "Nocturnal Animals",
+      "url": "/finn_cooke_/film/nocturnal-animals/",
+      "year": 2016
+    },
+    {
+      "date": "2026-09-13",
+      "rating": 3,
+      "slug": "good-time",
+      "title": "Good Time",
+      "url": "/finn_cooke_/film/good-time/",
+      "year": 2017
+    },
+    {
+      "date": "2026-09-06",
+      "rating": 1.5,
+      "slug": "the-butterfly-effect",
+      "title": "The Butterfly Effect",
+      "url": "/finn_cooke_/film/the-butterfly-effect/",
+      "year": 2004
+    },
+    {
+      "date": "2026-08-31",
+      "rating": 5,
+      "slug": "la-la-land",
+      "title": "La La Land",
+      "url": "/finn_cooke_/film/la-la-land/1/",
+      "year": 2016
+    },
+    {
+      "date": "2026-08-31",
+      "rating": 3.5,
+      "slug": "the-girl-with-the-dragon-tattoo-2011",
+      "title": "The Girl with the Dragon Tattoo",
+      "url": "/finn_cooke_/film/the-girl-with-the-dragon-tattoo-2011/",
+      "year": 2011
+    },
+    {
+      "date": "2026-08-30",
+      "rating": 3,
+      "slug": "casino-royale-2006",
+      "title": "Casino Royale",
+      "url": "/finn_cooke_/film/casino-royale-2006/",
+      "year": 2006
+    },
+    {
+      "date": "2026-08-25",
+      "rating": 2,
+      "slug": "the-adjustment-bureau",
+      "title": "The Adjustment Bureau",
+      "url": "/finn_cooke_/film/the-adjustment-bureau/",
+      "year": 2011
+    },
+    {
+      "date": "2026-08-24",
+      "rating": 3.5,
+      "slug": "tuner",
+      "title": "Tuner",
+      "url": "/finn_cooke_/film/tuner/",
+      "year": 2025
+    },
+    {
+      "date": "2026-08-23",
+      "rating": 2,
+      "slug": "hes-just-not-that-into-you",
+      "title": "He’s Just Not That Into You",
+      "url": "/finn_cooke_/film/hes-just-not-that-into-you/",
+      "year": 2009
+    },
+    {
+      "date": "2026-08-23",
+      "rating": 3.5,
+      "slug": "obsession-2025",
+      "title": "Obsession",
+      "url": "/finn_cooke_/film/obsession-2025/",
+      "year": 2025
+    },
+    {
+      "date": "2026-08-12",
+      "rating": 3.5,
+      "slug": "minority-report",
+      "title": "Minority Report",
+      "url": "/finn_cooke_/film/minority-report/",
+      "year": 2002
+    },
+    {
+      "date": "2026-08-07",
+      "rating": 3,
+      "slug": "waves-2019",
+      "title": "Waves",
+      "url": "/finn_cooke_/film/waves-2019/",
+      "year": 2019
+    },
+    {
+      "date": "2026-08-04",
+      "rating": 3.5,
+      "slug": "nightcrawler",
+      "title": "Nightcrawler",
+      "url": "/finn_cooke_/film/nightcrawler/",
+      "year": 2014
+    },
+    {
+      "date": "2026-07-28",
+      "rating": 3,
+      "slug": "marriage-story-2019",
+      "title": "Marriage Story",
+      "url": "/finn_cooke_/film/marriage-story-2019/",
+      "year": 2019
+    },
+    {
+      "date": "2026-07-26",
+      "rating": 3.5,
+      "slug": "the-invite-2026",
+      "title": "The Invite",
+      "url": "/finn_cooke_/film/the-invite-2026/",
+      "year": 2026
+    },
+    {
+      "date": "2026-07-25",
+      "rating": 4.5,
+      "slug": "the-odyssey-2026",
+      "title": "The Odyssey",
+      "url": "/finn_cooke_/film/the-odyssey-2026/",
+      "year": 2026
+    },
+    {
+      "date": "2026-07-24",
+      "rating": 3,
+      "slug": "insomnia-2002",
+      "title": "Insomnia",
+      "url": "/finn_cooke_/film/insomnia-2002/",
+      "year": 2002
+    },
+    {
+      "date": "2026-07-22",
+      "rating": 2.5,
+      "slug": "the-spectacular-now",
+      "title": "The Spectacular Now",
+      "url": "/finn_cooke_/film/the-spectacular-now/",
+      "year": 2013
+    },
+    {
+      "date": "2026-06-16",
+      "rating": 4,
+      "slug": "the-batman",
+      "title": "The Batman",
+      "url": "/finn_cooke_/film/the-batman/",
+      "year": 2022
+    },
+    {
+      "date": "2026-06-14",
+      "rating": 2.5,
+      "slug": "do-the-right-thing",
+      "title": "Do the Right Thing",
+      "url": "/finn_cooke_/film/do-the-right-thing/",
+      "year": 1989
+    },
+    {
+      "date": "2026-06-10",
+      "rating": 2.5,
+      "slug": "disclosure-day",
+      "title": "Disclosure Day",
+      "url": "/finn_cooke_/film/disclosure-day/",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-27",
+      "rating": 1,
+      "slug": "legends-2026",
+      "title": "Legends",
+      "url": "/finn_cooke_/film/legends-2026/",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-24",
+      "rating": 2,
+      "slug": "tom-clancys-jack-ryan-ghost-war",
+      "title": "Tom Clancy’s Jack Ryan: Ghost War",
+      "url": "/finn_cooke_/film/tom-clancys-jack-ryan-ghost-war/",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-23",
+      "rating": 4,
+      "slug": "harry-potter-and-the-deathly-hallows-part-2",
+      "title": "Harry Potter and the Deathly Hallows: Part 2",
+      "url": "/finn_cooke_/film/harry-potter-and-the-deathly-hallows-part-2/",
+      "year": 2011
+    },
+    {
+      "date": "2026-05-20",
+      "rating": 3,
+      "slug": "harry-potter-and-the-deathly-hallows-part-1",
+      "title": "Harry Potter and the Deathly Hallows: Part 1",
+      "url": "/finn_cooke_/film/harry-potter-and-the-deathly-hallows-part-1/",
+      "year": 2010
+    },
+    {
+      "date": "2026-05-17",
+      "rating": 4,
+      "slug": "harry-potter-and-the-half-blood-prince",
+      "title": "Harry Potter and the Half-Blood Prince",
+      "url": "/finn_cooke_/film/harry-potter-and-the-half-blood-prince/",
+      "year": 2009
+    },
+    {
+      "date": "2026-05-17",
+      "rating": 3,
+      "slug": "harry-potter-and-the-order-of-the-phoenix",
+      "title": "Harry Potter and the Order of the Phoenix",
+      "url": "/finn_cooke_/film/harry-potter-and-the-order-of-the-phoenix/",
+      "year": 2007
+    },
+    {
+      "date": "2026-05-17",
+      "rating": 3.5,
+      "slug": "harry-potter-and-the-goblet-of-fire",
+      "title": "Harry Potter and the Goblet of Fire",
+      "url": "/finn_cooke_/film/harry-potter-and-the-goblet-of-fire/",
+      "year": 2005
+    },
+    {
+      "date": "2026-05-17",
+      "rating": 4.5,
+      "slug": "harry-potter-and-the-prisoner-of-azkaban",
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "url": "/finn_cooke_/film/harry-potter-and-the-prisoner-of-azkaban/",
+      "year": 2004
+    },
+    {
+      "date": "2026-05-16",
+      "rating": 2.5,
+      "slug": "harry-potter-and-the-chamber-of-secrets",
+      "title": "Harry Potter and the Chamber of Secrets",
+      "url": "/finn_cooke_/film/harry-potter-and-the-chamber-of-secrets/",
+      "year": 2002
+    },
+    {
+      "date": "2026-05-16",
+      "rating": 3.5,
+      "slug": "harry-potter-and-the-philosophers-stone",
+      "title": "Harry Potter and the Philosopher’s Stone",
+      "url": "/finn_cooke_/film/harry-potter-and-the-philosophers-stone/",
+      "year": 2001
+    },
+    {
+      "date": "2026-05-15",
+      "rating": 4,
+      "slug": "source-code",
+      "title": "Source Code",
+      "url": "/finn_cooke_/film/source-code/",
+      "year": 2011
+    },
+    {
+      "date": "2026-05-14",
+      "rating": 2.5,
+      "slug": "first-reformed",
+      "title": "First Reformed",
+      "url": "/finn_cooke_/film/first-reformed/",
+      "year": 2017
+    },
+    {
+      "date": "2026-05-04",
+      "rating": 4.5,
+      "slug": "2001-a-space-odyssey",
+      "title": "2001: A Space Odyssey",
+      "url": "/finn_cooke_/film/2001-a-space-odyssey/",
+      "year": 1968
+    },
+    {
+      "date": "2026-05-04",
+      "rating": 5,
+      "slug": "dune-part-two",
+      "title": "Dune: Part Two",
+      "url": "/finn_cooke_/film/dune-part-two/",
+      "year": 2024
+    },
+    {
+      "date": "2026-05-04",
+      "rating": 4,
+      "slug": "dune-2021",
+      "title": "Dune",
+      "url": "/finn_cooke_/film/dune-2021/",
+      "year": 2021
+    },
+    {
+      "date": "2026-05-04",
+      "rating": 3,
+      "slug": "thief",
+      "title": "Thief",
+      "url": "/finn_cooke_/film/thief/",
+      "year": 1981
+    },
+    {
+      "date": "2026-05-03",
+      "rating": 3.5,
+      "slug": "drive-2011",
+      "title": "Drive",
+      "url": "/finn_cooke_/film/drive-2011/",
+      "year": 2011
+    },
+    {
+      "date": "2026-05-03",
+      "rating": 3.5,
+      "slug": "blade-runner-2049",
+      "title": "Blade Runner 2049",
+      "url": "/finn_cooke_/film/blade-runner-2049/",
+      "year": 2017
+    },
+    {
+      "date": "2026-05-03",
+      "rating": 2.5,
+      "slug": "hoppers",
+      "title": "Hoppers",
+      "url": "/finn_cooke_/film/hoppers/",
+      "year": 2026
+    },
+    {
+      "date": "2026-05-01",
+      "rating": 2,
+      "slug": "no-strings-attached",
+      "title": "No Strings Attached",
+      "url": "/finn_cooke_/film/no-strings-attached/",
+      "year": 2011
+    },
+    {
+      "date": "2026-05-01",
+      "rating": 4.5,
+      "slug": "sicario-2015",
+      "title": "Sicario",
+      "url": "/finn_cooke_/film/sicario-2015/",
+      "year": 2015
+    },
+    {
+      "date": "2026-04-28",
+      "rating": 4,
+      "slug": "little-miss-sunshine",
+      "title": "Little Miss Sunshine",
+      "url": "/finn_cooke_/film/little-miss-sunshine/",
+      "year": 2006
+    },
+    {
+      "date": "2026-04-26",
+      "rating": 3.5,
+      "slug": "kids",
+      "title": "Kids",
+      "url": "/finn_cooke_/film/kids/",
+      "year": 1995
+    },
+    {
+      "date": "2026-04-12",
+      "rating": 1.5,
+      "slug": "demolition",
+      "title": "Demolition",
+      "url": "/finn_cooke_/film/demolition/",
+      "year": 2015
+    },
+    {
+      "date": "2026-04-12",
+      "rating": 4,
+      "slug": "the-drama",
+      "title": "The Drama",
+      "url": "/finn_cooke_/film/the-drama/",
+      "year": 2026
+    },
+    {
+      "date": "2026-04-10",
+      "rating": 3.5,
+      "slug": "27-dresses",
+      "title": "27 Dresses",
+      "url": "/finn_cooke_/film/27-dresses/",
+      "year": 2008
+    },
+    {
+      "date": "2026-04-01",
+      "rating": 3.5,
+      "slug": "midnight-run",
+      "title": "Midnight Run",
+      "url": "/finn_cooke_/film/midnight-run/",
+      "year": 1988
+    },
+    {
+      "date": "2026-03-30",
+      "rating": 4.5,
+      "slug": "project-hail-mary",
+      "title": "Project Hail Mary",
+      "url": "/finn_cooke_/film/project-hail-mary/",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-28",
+      "rating": 3.5,
+      "slug": "scent-of-a-woman",
+      "title": "Scent of a Woman",
+      "url": "/finn_cooke_/film/scent-of-a-woman/",
+      "year": 1992
+    },
+    {
+      "date": "2026-03-25",
+      "rating": 4,
+      "slug": "enemy",
+      "title": "Enemy",
+      "url": "/finn_cooke_/film/enemy/",
+      "year": 2013
+    },
+    {
+      "date": "2026-03-24",
+      "rating": 4,
+      "slug": "the-phoenician-scheme",
+      "title": "The Phoenician Scheme",
+      "url": "/finn_cooke_/film/the-phoenician-scheme/",
+      "year": 2025
+    },
+    {
+      "date": "2026-03-22",
+      "rating": 4.5,
+      "slug": "stand-by-me",
+      "title": "Stand by Me",
+      "url": "/finn_cooke_/film/stand-by-me/",
+      "year": 1986
+    },
+    {
+      "date": "2026-03-22",
+      "rating": 3,
+      "slug": "moonrise-kingdom",
+      "title": "Moonrise Kingdom",
+      "url": "/finn_cooke_/film/moonrise-kingdom/",
+      "year": 2012
+    },
+    {
+      "date": "2026-03-22",
+      "rating": 4.5,
+      "slug": "stronger",
+      "title": "Stronger",
+      "url": "/finn_cooke_/film/stronger/",
+      "year": 2017
+    },
+    {
+      "date": "2026-03-21",
+      "rating": 4.5,
+      "slug": "500-days-of-summer",
+      "title": "(500) Days of Summer",
+      "url": "/finn_cooke_/film/500-days-of-summer/",
+      "year": 2009
+    },
+    {
+      "date": "2026-03-21",
+      "rating": 3,
+      "slug": "blue-valentine",
+      "title": "Blue Valentine",
+      "url": "/finn_cooke_/film/blue-valentine/",
+      "year": 2010
+    },
+    {
+      "date": "2026-03-21",
+      "rating": 4,
+      "slug": "10-things-i-hate-about-you",
+      "title": "10 Things I Hate About You",
+      "url": "/finn_cooke_/film/10-things-i-hate-about-you/",
+      "year": 1999
+    },
+    {
+      "date": "2026-03-21",
+      "rating": 2.5,
+      "slug": "peaky-blinders-the-immortal-man",
+      "title": "Peaky Blinders: The Immortal Man",
+      "url": "/finn_cooke_/film/peaky-blinders-the-immortal-man/",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-16",
+      "rating": 1,
+      "slug": "lost-in-translation",
+      "title": "Lost in Translation",
+      "url": "/finn_cooke_/film/lost-in-translation/",
+      "year": 2003
+    },
+    {
+      "date": "2026-03-14",
+      "rating": 4.5,
+      "slug": "train-dreams",
+      "title": "Train Dreams",
+      "url": "/finn_cooke_/film/train-dreams/",
+      "year": 2025
+    },
+    {
+      "date": "2026-03-14",
+      "rating": 3,
+      "slug": "wuthering-heights-2026",
+      "title": "Wuthering Heights",
+      "url": "/finn_cooke_/film/wuthering-heights-2026/",
+      "year": 2026
+    },
+    {
+      "date": "2026-03-13",
+      "rating": 2.5,
+      "slug": "magnolia",
+      "title": "Magnolia",
+      "url": "/finn_cooke_/film/magnolia/",
+      "year": 1999
+    },
+    {
+      "date": "2026-03-11",
+      "rating": 4,
+      "slug": "the-nice-guys",
+      "title": "The Nice Guys",
+      "url": "/finn_cooke_/film/the-nice-guys/",
+      "year": 2016
+    },
+    {
+      "date": "2026-03-09",
+      "rating": 1.5,
+      "slug": "punch-drunk-love",
+      "title": "Punch-Drunk Love",
+      "url": "/finn_cooke_/film/punch-drunk-love/",
+      "year": 2002
+    },
+    {
+      "date": "2026-03-08",
+      "rating": 5,
+      "slug": "before-midnight",
+      "title": "Before Midnight",
+      "url": "/finn_cooke_/film/before-midnight/",
+      "year": 2013
+    },
+    {
+      "date": "2026-03-08",
+      "rating": 2,
+      "slug": "the-master-2012",
+      "title": "The Master",
+      "url": "/finn_cooke_/film/the-master-2012/",
+      "year": 2012
+    },
+    {
+      "date": "2026-03-08",
+      "rating": 4.5,
+      "slug": "the-pianist",
+      "title": "The Pianist",
+      "url": "/finn_cooke_/film/the-pianist/",
+      "year": 2002
+    },
+    {
+      "date": "2026-03-08",
+      "rating": 4.5,
+      "slug": "se7en",
+      "title": "Se7en",
+      "url": "/finn_cooke_/film/se7en/",
+      "year": 1995
+    },
+    {
+      "date": "2026-03-07",
+      "rating": 4,
+      "slug": "phantom-thread",
+      "title": "Phantom Thread",
+      "url": "/finn_cooke_/film/phantom-thread/",
+      "year": 2017
+    },
+    {
+      "date": "2026-03-07",
+      "rating": 4,
+      "slug": "american-graffiti",
+      "title": "American Graffiti",
+      "url": "/finn_cooke_/film/american-graffiti/",
+      "year": 1973
+    },
+    {
+      "date": "2026-03-07",
+      "rating": 4.5,
+      "slug": "the-insider",
+      "title": "The Insider",
+      "url": "/finn_cooke_/film/the-insider/",
+      "year": 1999
+    },
+    {
+      "date": "2026-03-07",
+      "rating": 4,
+      "slug": "la-confidential",
+      "title": "L.A. Confidential",
+      "url": "/finn_cooke_/film/la-confidential/",
+      "year": 1997
+    },
+    {
+      "date": "2026-02-23",
+      "rating": 4.5,
+      "slug": "goodfellas",
+      "title": "GoodFellas",
+      "url": "/finn_cooke_/film/goodfellas/",
+      "year": 1990
+    },
+    {
+      "date": "2026-02-21",
+      "rating": 3.5,
+      "slug": "crime-101",
+      "title": "Crime 101",
+      "url": "/finn_cooke_/film/crime-101/",
+      "year": 2026
+    },
+    {
+      "date": "2026-02-21",
+      "rating": 4.5,
+      "slug": "uncut-gems",
+      "title": "Uncut Gems",
+      "url": "/finn_cooke_/film/uncut-gems/",
+      "year": 2019
+    },
+    {
+      "date": "2026-02-20",
+      "rating": 5,
+      "slug": "detachment",
+      "title": "Detachment",
+      "url": "/finn_cooke_/film/detachment/",
+      "year": 2011
+    },
+    {
+      "date": "2026-02-20",
+      "rating": 5,
+      "slug": "incendies",
+      "title": "Incendies",
+      "url": "/finn_cooke_/film/incendies/",
+      "year": 2010
+    },
+    {
+      "date": "2026-02-16",
+      "rating": 4,
+      "slug": "the-singers-2025",
+      "title": "The Singers",
+      "url": "/finn_cooke_/film/the-singers-2025/",
+      "year": 2025
+    },
+    {
+      "date": "2026-02-16",
+      "rating": 4.5,
+      "slug": "before-sunset",
+      "title": "Before Sunset",
+      "url": "/finn_cooke_/film/before-sunset/",
+      "year": 2004
+    },
+    {
+      "date": "2026-02-15",
+      "rating": 5,
+      "slug": "before-sunrise",
+      "title": "Before Sunrise",
+      "url": "/finn_cooke_/film/before-sunrise/",
+      "year": 1995
+    },
+    {
+      "date": "2026-02-15",
+      "rating": 4,
+      "slug": "the-grand-budapest-hotel",
+      "title": "The Grand Budapest Hotel",
+      "url": "/finn_cooke_/film/the-grand-budapest-hotel/",
+      "year": 2014
+    },
+    {
+      "date": "2026-02-15",
+      "rating": 3,
+      "slug": "aftersun",
+      "title": "Aftersun",
+      "url": "/finn_cooke_/film/aftersun/",
+      "year": 2022
+    },
+    {
+      "date": "2026-02-15",
+      "rating": 2.5,
+      "slug": "vertigo",
+      "title": "Vertigo",
+      "url": "/finn_cooke_/film/vertigo/",
+      "year": 1958
+    },
+    {
+      "date": "2026-02-15",
+      "rating": 3,
+      "slug": "fargo",
+      "title": "Fargo",
+      "url": "/finn_cooke_/film/fargo/",
+      "year": 1996
+    },
+    {
+      "date": "2026-02-14",
+      "rating": 3.5,
+      "slug": "plus-one-2019",
+      "title": "Plus One",
+      "url": "/finn_cooke_/film/plus-one-2019/",
+      "year": 2019
+    },
+    {
+      "date": "2026-02-14",
+      "rating": 3,
+      "slug": "fools-gold-2008",
+      "title": "Fool’s Gold",
+      "url": "/finn_cooke_/film/fools-gold-2008/",
+      "year": 2008
+    },
+    {
+      "date": "2026-02-14",
+      "rating": 4,
+      "slug": "pretty-woman",
+      "title": "Pretty Woman",
+      "url": "/finn_cooke_/film/pretty-woman/",
+      "year": 1990
+    },
+    {
+      "date": "2026-02-14",
+      "rating": 4,
+      "slug": "when-harry-met-sally",
+      "title": "When Harry Met Sally…",
+      "url": "/finn_cooke_/film/when-harry-met-sally/",
+      "year": 1989
+    },
+    {
+      "date": "2026-02-14",
+      "rating": 5,
+      "slug": "notting-hill",
+      "title": "Notting Hill",
+      "url": "/finn_cooke_/film/notting-hill/",
+      "year": 1999
+    },
+    {
+      "date": "2026-02-13",
+      "rating": 4.5,
+      "slug": "there-will-be-blood",
+      "title": "There Will Be Blood",
+      "url": "/finn_cooke_/film/there-will-be-blood/",
+      "year": 2007
+    },
+    {
+      "date": "2026-02-10",
+      "rating": 4,
+      "slug": "once-upon-a-time-in-hollywood",
+      "title": "Once Upon a Time… in Hollywood",
+      "url": "/finn_cooke_/film/once-upon-a-time-in-hollywood/",
+      "year": 2019
+    },
+    {
+      "date": "2026-02-08",
+      "rating": 4.5,
+      "slug": "paris-texas",
+      "title": "Paris, Texas",
+      "url": "/finn_cooke_/film/paris-texas/",
+      "year": 1984
+    },
+    {
+      "date": "2026-02-08",
+      "rating": 4,
+      "slug": "taxi-driver",
+      "title": "Taxi Driver",
+      "url": "/finn_cooke_/film/taxi-driver/",
+      "year": 1976
+    },
+    {
+      "date": "2026-02-08",
+      "rating": 4.5,
+      "slug": "inglourious-basterds",
+      "title": "Inglourious Basterds",
+      "url": "/finn_cooke_/film/inglourious-basterds/",
+      "year": 2009
+    },
+    {
+      "date": "2026-02-07",
+      "rating": 3,
+      "slug": "minions",
+      "title": "Minions",
+      "url": "/finn_cooke_/film/minions/",
+      "year": 2015
+    },
+    {
+      "date": "2026-02-07",
+      "rating": 4,
+      "slug": "three-billboards-outside-ebbing-missouri",
+      "title": "Three Billboards Outside Ebbing, Missouri",
+      "url": "/finn_cooke_/film/three-billboards-outside-ebbing-missouri/",
+      "year": 2017
+    },
+    {
+      "date": "2026-02-07",
+      "rating": 5,
+      "slug": "la-la-land",
+      "title": "La La Land",
+      "url": "/finn_cooke_/film/la-la-land/",
+      "year": 2016
+    },
+    {
+      "date": "2026-02-06",
+      "rating": 3.5,
+      "slug": "manchester-by-the-sea",
+      "title": "Manchester by the Sea",
+      "url": "/finn_cooke_/film/manchester-by-the-sea/",
+      "year": 2016
+    },
+    {
+      "date": "2026-02-04",
+      "rating": 5,
+      "slug": "the-game",
+      "title": "The Game",
+      "url": "/finn_cooke_/film/the-game/",
+      "year": 1997
+    },
+    {
+      "date": "2026-02-02",
+      "rating": 4.5,
+      "slug": "the-sixth-sense",
+      "title": "The Sixth Sense",
+      "url": "/finn_cooke_/film/the-sixth-sense/",
+      "year": 1999
+    },
+    {
+      "date": "2026-02-01",
+      "rating": 4,
+      "slug": "reservoir-dogs",
+      "title": "Reservoir Dogs",
+      "url": "/finn_cooke_/film/reservoir-dogs/",
+      "year": 1992
+    },
+    {
+      "date": "2026-02-01",
+      "rating": 4,
+      "slug": "gone-girl",
+      "title": "Gone Girl",
+      "url": "/finn_cooke_/film/gone-girl/",
+      "year": 2014
+    },
+    {
+      "date": "2026-02-01",
+      "rating": 3.5,
+      "slug": "casino",
+      "title": "Casino",
+      "url": "/finn_cooke_/film/casino/",
+      "year": 1995
+    },
+    {
+      "date": "2026-02-01",
+      "rating": 3.5,
+      "slug": "my-summer-of-love",
+      "title": "My Summer of Love",
+      "url": "/finn_cooke_/film/my-summer-of-love/",
+      "year": 2004
+    },
+    {
+      "date": "2026-01-31",
+      "rating": 3,
+      "slug": "the-rip-2026",
+      "title": "The Rip",
+      "url": "/finn_cooke_/film/the-rip-2026/",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-31",
+      "rating": 1,
+      "slug": "agatha-christies-seven-dials",
+      "title": "Agatha Christie’s Seven Dials",
+      "url": "/finn_cooke_/film/agatha-christies-seven-dials/",
+      "year": 2026
+    },
+    {
+      "date": "2026-01-31",
+      "rating": 5,
+      "slug": "heat-1995",
+      "title": "Heat",
+      "url": "/finn_cooke_/film/heat-1995/",
+      "year": 1995
+    },
+    {
+      "date": "2026-01-30",
+      "rating": 4.5,
+      "slug": "boogie-nights",
+      "title": "Boogie Nights",
+      "url": "/finn_cooke_/film/boogie-nights/",
+      "year": 1997
+    },
+    {
+      "date": "2026-01-30",
+      "rating": 4,
+      "slug": "the-usual-suspects",
+      "title": "The Usual Suspects",
+      "url": "/finn_cooke_/film/the-usual-suspects/",
+      "year": 1995
+    },
+    {
+      "date": "2026-01-28",
+      "rating": 5,
+      "slug": "primal-fear",
+      "title": "Primal Fear",
+      "url": "/finn_cooke_/film/primal-fear/",
+      "year": 1996
+    },
+    {
+      "date": "2026-01-27",
+      "rating": 3,
+      "slug": "zootopia-2",
+      "title": "Zootopia 2",
+      "url": "/finn_cooke_/film/zootopia-2/",
+      "year": 2025
+    },
+    {
+      "date": "2026-01-27",
+      "rating": 4.5,
+      "slug": "zodiac",
+      "title": "Zodiac",
+      "url": "/finn_cooke_/film/zodiac/",
+      "year": 2007
+    },
+    {
+      "date": "2026-01-25",
+      "rating": 4,
+      "slug": "eternal-sunshine-of-the-spotless-mind",
+      "title": "Eternal Sunshine of the Spotless Mind",
+      "url": "/finn_cooke_/film/eternal-sunshine-of-the-spotless-mind/",
+      "year": 2004
+    },
+    {
+      "date": "2026-01-25",
+      "rating": 4.5,
+      "slug": "hamnet",
+      "title": "Hamnet",
+      "url": "/finn_cooke_/film/hamnet/",
+      "year": 2025
+    },
+    {
+      "date": "2026-01-24",
+      "rating": 3.5,
+      "slug": "the-social-network",
+      "title": "The Social Network",
+      "url": "/finn_cooke_/film/the-social-network/",
+      "year": 2010
+    },
+    {
+      "date": "2026-01-23",
+      "rating": 3.5,
+      "slug": "the-iron-claw-2023",
+      "title": "The Iron Claw",
+      "url": "/finn_cooke_/film/the-iron-claw-2023/",
+      "year": 2023
+    },
+    {
+      "date": "2026-01-22",
+      "rating": 5,
+      "slug": "normal-people-2020",
+      "title": "Normal People",
+      "url": "/finn_cooke_/film/normal-people-2020/",
+      "year": 2020
+    },
+    {
+      "date": "2026-01-19",
+      "rating": 4,
+      "slug": "true-romance",
+      "title": "True Romance",
+      "url": "/finn_cooke_/film/true-romance/",
+      "year": 1993
+    },
+    {
+      "date": "2026-01-18",
+      "rating": 3.5,
+      "slug": "we-live-in-time",
+      "title": "We Live in Time",
+      "url": "/finn_cooke_/film/we-live-in-time/",
+      "year": 2024
+    },
+    {
+      "date": "2026-01-18",
+      "rating": 2.5,
+      "slug": "dog-day-afternoon",
+      "title": "Dog Day Afternoon",
+      "url": "/finn_cooke_/film/dog-day-afternoon/",
+      "year": 1975
+    },
+    {
+      "date": "2026-01-17",
+      "rating": 4.5,
+      "slug": "a-bronx-tale",
+      "title": "A Bronx Tale",
+      "url": "/finn_cooke_/film/a-bronx-tale/",
+      "year": 1993
+    },
+    {
+      "date": "2026-01-11",
+      "rating": 4,
+      "slug": "marty-supreme",
+      "title": "Marty Supreme",
+      "url": "/finn_cooke_/film/marty-supreme/",
+      "year": 2025
+    },
+    {
+      "date": "2026-01-05",
+      "rating": 4,
+      "slug": "green-book",
+      "title": "Green Book",
+      "url": "/finn_cooke_/film/green-book/",
+      "year": 2018
+    },
+    {
+      "date": "2026-01-04",
+      "rating": 5,
+      "slug": "about-time",
+      "title": "About Time",
+      "url": "/finn_cooke_/film/about-time/",
+      "year": 2013
+    },
+    {
+      "date": "2026-01-01",
+      "rating": 4.5,
+      "slug": "mid90s",
+      "title": "mid90s",
+      "url": "/finn_cooke_/film/mid90s/",
+      "year": 2018
+    }
+  ],
+  "entries": 143,
+  "distinct": 140,
+  "ratingSum": 517,
+  "totalMinutes": 17958,
+  "monthly": [
+    {
+      "count": 21,
+      "average": 3.9285714285714284
+    },
+    {
+      "count": 32,
+      "average": 4.046875
+    },
+    {
+      "count": 25,
+      "average": 3.64
+    },
+    {
+      "count": 6,
+      "average": 3.3333333333333335
+    },
+    {
+      "count": 21,
+      "average": 3.3333333333333335
+    },
+    {
+      "count": 3,
+      "average": 3
+    },
+    {
+      "count": 5,
+      "average": 3.3
+    },
+    {
+      "count": 10,
+      "average": 3.25
+    },
+    {
+      "count": 3,
+      "average": 2.5
+    },
+    {
+      "count": 11,
+      "average": 3.272727272727273
+    },
+    {
+      "count": 6,
+      "average": 3.75
+    },
+    {
+      "count": 0,
+      "average": null
+    }
+  ],
+  "distribution": [
+    0,
+    4,
+    4,
+    5,
+    13,
+    18,
+    26,
+    32,
+    27,
+    14
+  ],
+  "oldest": 1958,
+  "newest": 2026,
+  "above": 61,
+  "below": 78,
+  "equal": 1
+}
